@@ -1,4 +1,4 @@
-<a href="https://xaulx.com/zh-CN"><img src="assets/banner-zh.png" width="100%" alt="2027 全球黄金外汇券商白皮书，Lin Trades Gold 发布"></a>
+<img src="assets/banner-zh.png" width="100%" alt="2027 全球黄金外汇券商白皮书，Lin Trades Gold 发布">
 
 <p align="center"><a href="zh-CN/README.md"><img src="assets/btn-read-zh.png" height="44" alt="在线阅读"></a> <a href="pdf/Gold-Broker-White-Paper-2027-zh-CN.pdf"><img src="assets/btn-pdf-zh.png" height="44" alt="下载 PDF"></a> <a href="https://xaulx.com/zh-CN"><img src="assets/btn-site-zh.png" height="44" alt="打开 xaulx.com"></a></p>
 
@@ -8,7 +8,7 @@
 
 **钱放在哪、怎么拿回来、做一手黄金到底花多少钱。**
 
-27 家券商，140 家公司，29 个监管机构，24 个国家和地区。数据截至 2026 年 12 月 31 日。发布方：[Lin Trades Gold](https://xaulx.com/zh-CN)。
+27 家券商，140 家公司，29 个监管机构，24 个国家和地区。数据截至 2026 年 12 月 31 日。发布方：Lin Trades Gold。
 
 ## 主要发现
 
@@ -28,22 +28,13 @@
 
 [阅读全文](zh-CN/README.md)
 
-## 在 xaulx.com 上用这些工具
+## 用你自己的数字算一算
 
 | 工具 | 能回答什么 |
 |---|---|
 | [券商牌照查询](https://xaulx.com/zh-CN/brokers/check) | 一家券商背后是哪家公司、谁在管 |
-| [券商匹配](https://xaulx.com/zh-CN/brokers/match) | 答几个问题，看哪些券商适合你的国家 |
-| [点差成本](https://xaulx.com/zh-CN/tools/spread) | 按你的手数，点差折合多少美元 |
 | [过夜费](https://xaulx.com/zh-CN/tools/swap) | 每晚要付多少 |
 | [保证金](https://xaulx.com/zh-CN/tools/margin) | 一笔单子占用多少钱 |
-| [仓位大小](https://xaulx.com/zh-CN/tools/position-size) | 你的账户适合做几手 |
-| [实时金价](https://xaulx.com/zh-CN/gold-price) | 按你的货币看金价 |
-| [财经日历](https://xaulx.com/zh-CN/calendar) | 非农、通胀和美联储日期 |
-
-券商评测：[Admirals](https://xaulx.com/zh-CN/brokers/admirals) · [AvaTrade](https://xaulx.com/zh-CN/brokers/avatrade) · [CMC Markets](https://xaulx.com/zh-CN/brokers/cmc-markets) · [EBC Financial Group](https://xaulx.com/zh-CN/brokers/ebc) · [Eightcap](https://xaulx.com/zh-CN/brokers/eightcap) · [Exness](https://xaulx.com/zh-CN/brokers/exness) · [FBS](https://xaulx.com/zh-CN/brokers/fbs) · [FOREX.com](https://xaulx.com/zh-CN/brokers/forex-com) · [FP Markets](https://xaulx.com/zh-CN/brokers/fp-markets) · [FxPro](https://xaulx.com/zh-CN/brokers/fxpro) · [FXTM](https://xaulx.com/zh-CN/brokers/fxtm) · [HFM](https://xaulx.com/zh-CN/brokers/hfm) · [IC Markets](https://xaulx.com/zh-CN/brokers/ic-markets) · [IG](https://xaulx.com/zh-CN/brokers/ig) · [OANDA](https://xaulx.com/zh-CN/brokers/oanda) · [Octa](https://xaulx.com/zh-CN/brokers/octa) · [Pepperstone](https://xaulx.com/zh-CN/brokers/pepperstone) · [Saxo](https://xaulx.com/zh-CN/brokers/saxo) · [ThinkMarkets](https://xaulx.com/zh-CN/brokers/thinkmarkets) · [Tickmill](https://xaulx.com/zh-CN/brokers/tickmill) · [TMGM](https://xaulx.com/zh-CN/brokers/tmgm) · [Vantage](https://xaulx.com/zh-CN/brokers/vantage) · [XM](https://xaulx.com/zh-CN/brokers/xm) · [XTB](https://xaulx.com/zh-CN/brokers/xtb)
-
-按国家和地区看：[美国](https://xaulx.com/zh-CN/brokers/best/united-states) · [英国](https://xaulx.com/zh-CN/brokers/best/united-kingdom) · [欧盟](https://xaulx.com/zh-CN/brokers/best/european-union) · [澳大利亚](https://xaulx.com/zh-CN/brokers/best/australia) · [加拿大](https://xaulx.com/zh-CN/brokers/best/canada) · [新加坡](https://xaulx.com/zh-CN/brokers/best/singapore) · [马来西亚](https://xaulx.com/zh-CN/brokers/best/malaysia) · [印度尼西亚](https://xaulx.com/zh-CN/brokers/best/indonesia) · [泰国](https://xaulx.com/zh-CN/brokers/best/thailand) · [越南](https://xaulx.com/zh-CN/brokers/best/vietnam) · [菲律宾](https://xaulx.com/zh-CN/brokers/best/philippines) · [印度](https://xaulx.com/zh-CN/brokers/best/india) · [日本](https://xaulx.com/zh-CN/brokers/best/japan) · [中国香港](https://xaulx.com/zh-CN/brokers/best/hong-kong) · [中国大陆](https://xaulx.com/zh-CN/brokers/best/china) · [台湾](https://xaulx.com/zh-CN/brokers/best/taiwan) · [阿联酋](https://xaulx.com/zh-CN/brokers/best/uae) · [南非](https://xaulx.com/zh-CN/brokers/best/south-africa) · [肯尼亚](https://xaulx.com/zh-CN/brokers/best/kenya) · [尼日利亚](https://xaulx.com/zh-CN/brokers/best/nigeria) · [韩国](https://xaulx.com/zh-CN/brokers/best/south-korea) · [土耳其](https://xaulx.com/zh-CN/brokers/best/turkey) · [蒙古](https://xaulx.com/zh-CN/brokers/best/mongolia) · [巴西](https://xaulx.com/zh-CN/brokers/best/brazil)
 
 ## 文件
 

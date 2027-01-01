@@ -32,16 +32,7 @@ LOTS=[.05,.1,.2,.5,1.0]; P=3580; room=lambda l,s,lev=500,eq=1000:(eq-s/100*P*100
 SRC=[('World Gold Council, Gold Demand Trends Q3 2026','https://www.gold.org/download/file/21338/Executive-summary.pdf'),('World Gold Council, Gold Outlook 2027','https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks'),('Gold in 2026: −17%, year-end near $3,578, record $5,595','https://longbridge.com/en/news/310219609'),('COMEX gold by month, 2026','https://goldoilprice.com/historical/gold/2026'),('Finance Magnates, metals share of retail CFD volume and GVZ, December 2026','https://www.financemagnates.com/forex/analysis/2027-outlook-could-gold-capture-85-of-the-cfd-market/'),('Finance Magnates Intelligence, 265 brokers tracked, June 2026','https://www.financemagnates.com/forex/finance-magnates-intelligence-expands-broker-volumes-coverage-to-265-brokers/'),('Finance Magnates, second-quarter volume, November 2026','https://www.tradingview.com/news/financemagnates:0fdd1eea9094b:0-gold-loses-ground-in-retail-cfd-trading-as-currency-pairs-gain/'),('Finance Magnates, five trends of 2025','https://www.financemagnates.com/forex/cfd-industry-stats-from-2025-five-defining-trends-and-one-prediction-for-2026/'),('FinanceFeeds, MT5 share, first quarter 2026','https://financefeeds.com/mt4-brokers-that-support-token-trading/'),('BIS Triennial Survey, April 2025','https://www.bis.org/press/p250930.htm'),('FCA, twenty-four CFD firms closing, September 2026','https://www.fca.org.uk/news/press-releases/twenty-four-cfd-firms-closing-crackdown-misuse-uk-authorisation'),('FCA, firms selling CFDs, December 2025','https://www.fca.org.uk/freedom-information/information-firms-selling-contract-difference-products-december-2025'),('FCA rules on client categories (PS26/23), summary by Sidley','https://www.sidley.com/en/insights/newsupdates/2026/12/uk-eu-investment-management-update-december-2026'),('KNF prepares a new CFD intervention, November 2026','https://liquidityfinder.com/news/polands-knf-prepares-new-cfd-product-intervention-as-xtb-shares-fall-175'),('ESMA statement of 24 February 2026, summary by Devexperts','https://devexperts.com/blog/how-cfd-regulation-in-europe-is-pushing-brokers-toward-listed-markets/'),('Bahamas, Securities Industry (Contracts for Differences) Rules 2020','https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/2020/2020-0078/2020-0078.pdf'),('Offshore retail rules compared, December 2026','https://www.fxbrokertrust.com/insights/maslicensed-vs-offshore-forex-brokers-in-singapore'),('Bermuda and Seychelles licence rules, December 2026','https://prifinance.com/en/forex/'),('UK loss rates by broker, April 2026','https://www.theinvestorscentre.co.uk/trading/statistics/cfd-trading/'),('Loss rates of 29 providers, December 2026','https://tradinglookup.com/brokers/'),('CompareForexBrokers, live gold spread test, 30 Nov – 11 Dec 2026','https://www.compareforexbrokers.com/platforms/gold/'),('RinTrade, 19 standard accounts, 9 July 2026','https://rintrade.com/rankings/lowest-spread-xauusd-brokers/'),('Copi-Tools, daily overnight charges','https://copi-tools.com/blog/xauusd-swap-calculator/'),('CME gold margins, January and February 2026','https://investinglive.com/commodities/more-on-cme-raises-margins-on-comex-gold-and-silver-futures-after-extreme-volatility-20260205/'),('CME margin dates, ThinkMarkets','https://www.thinkmarkets.com/uk/trading-academy/commodities/how-to-trade-gold-and-silver-during-extreme-volatility/'),('Weekend gold, launches in 2026','https://www.fxbrokertrust.com/insights/weekend-gold-trading-liquidity-pricing-and-hedging'),('Exness, gold margin around news','https://get.exness.help/hc/en-us/articles/17854173039388-Commodities'),('XM, stable leverage','https://www.xm.com/stable-leverage'),('EBC, leverage around data releases','https://www.ebc.com/forex/important-notice-notice-on-leverage-adjustments-during-pmt'),('Gold daily range in December 2026, IFC Markets daily prices','https://www.ifcmarkets.com/en/historical-data/precious-metals-history/xauusd'),('Federal Reserve, FOMC calendar','https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'),('Gold low of $3,428 on 25 November 2026, World Gold Council via The Romania Journal','https://www.romaniajournal.ro/business/gold-is-heading-towards-its-most-volatile-year-since-2008/')]
 KEY=['gdt','out','yr','mon','fm','fmi','fmq','fm25','mt5','bis','fca','fca74','ps','knf','esma','bah','off','ber','uk','loss','cfb','rin','copi','cme','cmed','wk','exn','xm','ebc','rng','fomc','low']; R={k:f'[\\[{i}\\]]({u})' for i,(k,(_,u)) in enumerate(zip(KEY,SRC),1)}; assert len(KEY)==len(SRC)
 NOPAGE={'acy','capital-com','pu-prime'}; BEST={'de':'european-union'}
-NEXT={1:[('gold-price','Live gold price','实时金价'),('gold-trading-hours','Gold trading hours in your time zone','你所在时区的黄金交易时间')],
-5:[('brokers/check','Look up a licence in two minutes','两分钟查一张牌照'),('brokers/ratings','All broker reviews','全部券商评测')],
-8:[('brokers/category/fast-withdrawal','Brokers with fast withdrawals','出金快的券商')],
-9:[('guides/money-management/currency-conversion-fees-trading-account','What currency conversion costs you','换汇费到底收多少')],
-10:[('tools/spread','Spread cost calculator','点差成本计算器'),('guides/money-management/cost-of-trading-one-lot-of-gold','The full cost of one lot','做一手黄金的全部成本'),('guides/money-management/how-to-measure-your-gold-spread','Measure your own spread','怎么测自己的点差')],
-11:[('tools/swap','Overnight cost calculator','过夜费计算器'),('guides/money-management/triple-swap-wednesday-gold','The night that counts three times','为什么有一晚收三倍'),('guides/regulation/swap-free-gold-account-explained','How swap-free accounts work','免息账户怎么运作')],
-12:[('tools/margin','Margin calculator','保证金计算器'),('tools/position-size','Position size calculator','仓位计算器')],
-13:[('calendar','Economic calendar','财经日历')],
-15:[('calendar','Economic calendar','财经日历'),('daily','Daily gold brief','每日黄金简报')],
-16:[('brokers/match','Find a broker for your country','按你的国家找券商'),('brokers','Compare brokers side by side','券商逐项对比')]}
+NEXT={5:[('brokers/check','Look up a licence','查一张牌照')],11:[('tools/swap','Overnight cost calculator','过夜费计算器')],12:[('tools/margin','Margin calculator','保证金计算器')]}
 def addnext(x,Z):
     L=x.split('\n'); base=U+('/zh-CN' if Z else ''); out=[]; cur=None
     def flush():
@@ -65,7 +56,7 @@ ms=['1 月','2 月','3 月','4 月','5 月','6 月','7 月','8 月','9 月','10 
 HQ={'London, UK':'英国伦敦','Melbourne, Australia':'澳大利亚墨尔本','Sydney, Australia':'澳大利亚悉尼','New York, US':'美国纽约','New Jersey, US':'美国新泽西','Limassol, Cyprus':'塞浦路斯利马索尔','Dublin, Ireland':'爱尔兰都柏林','Copenhagen, Denmark':'丹麦哥本哈根','Warsaw, Poland':'波兰华沙','Tallinn, Estonia':'爱沙尼亚塔林'}
 def report(l):
     Z=l=='zh'; t=lambda a,b:b if Z else a; pr=U+('/zh-CN' if Z else ''); img=lambda n,a:f'\n![{a}](../charts/{n}-{l}.svg)\n'; J='、' if Z else ', '; own=lambda s:'Own' if not Z else '自有平台'
-    link=lambda b:b['name'] if b['slug'] in NOPAGE else f"[{b['name']}]({pr}/brokers/{b['slug']})"; SL={c['en']:c['slug'] for c in CT}; best=lambda a,z:f'[{z if Z else a}]({pr}/brokers/best/{SL[a]})'
+    link=lambda b:b['name']; best=lambda a,z:z if Z else a
     f=lambda x:f'{x:,.0f}'; o=[]; w=lambda a,b:o.append(t(a,b))
     w(f'''# Global Gold and Forex Broker White Paper 2027
 
@@ -76,7 +67,7 @@ Published by [Lin Trades Gold]({U}).
 
 In 2026 the business of leveraged trading for individuals became a gold business. Metals, mostly gold, made up about 77% of the volume {R['fm']}. The rules, the costs and the habits around it were built for currency pairs, which move less, cost less to hold and do not lose more than a third of their price in ten months.
 
-This paper asks what that means for the person placing the trade. It follows the money in the order a trader meets it: which company signs the contract, how a withdrawal comes back, what one lot costs to open and to keep, and what happens on a day when gold moves $100. Brokers are listed by name. There is no ranking, no score and no price forecast. Broker and country names link to their pages on [{U[8:]}]({U}), where the details are kept up to date.
+This paper asks what that means for the person placing the trade. It follows the money in the order a trader meets it: which company signs the contract, how a withdrawal comes back, what one lot costs to open and to keep, and what happens on a day when gold moves $100. Brokers are listed by name. There is no ranking, no score and no price forecast.
 
 ## Ten findings
 ''',f'''# 2027 全球黄金外汇券商白皮书
@@ -88,7 +79,7 @@ This paper asks what that means for the person placing the trade. It follows the
 
 2026 年，散户的杠杆交易变成了一门黄金生意：以黄金为主的金属，占了成交量的约 77% {R['fm']}。可是这一行的规则、收费和习惯，都是照着货币对建起来的。货币对波动小，拿着过夜便宜，也不会十个月跌掉三分之一以上。
 
-这份白皮书想弄清楚，这对真正下单的人意味着什么。它按交易者碰到事情的顺序往下走：跟你签约的是哪家公司，出金怎么回来，做一手要花多少、拿着又要花多少，黄金一天走 100 美元的时候会发生什么。券商按名称排列，不排名，不打分，不预测金价。点券商名或国家名，可以打开 [{U[8:]}]({pr}) 上对应的页面，那里的资料会持续更新。
+这份白皮书想弄清楚，这对真正下单的人意味着什么。它按交易者碰到事情的顺序往下走：跟你签约的是哪家公司，出金怎么回来，做一手要花多少、拿着又要花多少，黄金一天走 100 美元的时候会发生什么。券商按名称排列，不排名，不打分，不预测金价。
 
 ## 十个发现
 ''')
@@ -384,8 +375,6 @@ In April CMC Markets opened a weekend gold contract. In July Vantage started a r
 7. What does one lot cost to hold for a night, and for how many nights is it free, if at all?
 8. What happens to my margin before a big release, and at what level are my trades closed?
 
-The first two take two minutes with the [licence check]({pr}/brokers/check).
-
 # The brokers, one by one
 
 ''',f'''12 月前 14 个交易日，黄金平均每天从高到低走 102 美元；1 月到 7 月平均约 132 美元 {R['rng']}。做 0.1 手，12 月里平均一天的反向行情就能把账户用光；做 0.5 手，只要五分之一天。在英国、欧盟、澳大利亚的 20 倍上限下，同样的账户连 0.1 手都开不了：保证金要 1,790 美元。
@@ -420,8 +409,6 @@ The first two take two minutes with the [licence check]({pr}/brokers/check).
 6. 在我交易的时段，做一手一进一出花多少美元？
 7. 一手拿一晚多少钱？有没有免息，免几晚？
 8. 大数据之前保证金会不会变？跌到多少会被平仓？
-
-前两个问题，用[牌照查询]({pr}/brokers/check)两分钟就能答。
 
 # 逐家档案
 
@@ -523,8 +510,8 @@ def landing(l):
     Z=l=='zh'; t=lambda a,b:b if Z else a; p=U+('/zh-CN' if Z else ''); d='zh-CN' if Z else 'en'; pdf=f'pdf/Gold-Broker-White-Paper-2027-{d}.pdf'; q=f'{24*nm/10/(24*nm/10+8*rm/10)*100:.0f}'
     btn=lambda n,u,a:f'<a href="{u}"><img src="assets/btn-{n}-{l}.png" height="44" alt="{a}"></a>'
     ch=lambda n,a:f'<img src="charts/{n}-{l}.svg" width="100%" alt="{a}">'
-    tools=[('brokers/check','Licence check','券商牌照查询','Which company and which regulator stand behind a broker','一家券商背后是哪家公司、谁在管'),('brokers/match','Broker finder','券商匹配','Answer a few questions, see the brokers that fit your country','答几个问题，看哪些券商适合你的国家'),('tools/spread','Spread cost','点差成本','What the spread costs on your lot size','按你的手数，点差折合多少美元'),('tools/swap','Overnight cost','过夜费','What you pay for each night','每晚要付多少'),('tools/margin','Margin','保证金','How much money one trade ties up','一笔单子占用多少钱'),('tools/position-size','Position size','仓位大小','How many lots fit your account','你的账户适合做几手'),('gold-price','Gold price','实时金价','Live price in your currency','按你的货币看金价'),('calendar','Calendar','财经日历','Jobs, inflation and Fed dates','非农、通胀和美联储日期')]
-    x=f"""<a href="{p}"><img src="assets/banner-{l}.png" width="100%" alt="{t('Global Gold and Forex Broker White Paper 2027, by Lin Trades Gold','2027 全球黄金外汇券商白皮书，Lin Trades Gold 发布')}"></a>
+    tools=[('brokers/check','Licence check','券商牌照查询','Which company and which regulator stand behind a broker','一家券商背后是哪家公司、谁在管'),('tools/swap','Overnight cost','过夜费','What you pay for each night','每晚要付多少'),('tools/margin','Margin','保证金','How much money one trade ties up','一笔单子占用多少钱')]
+    x=f"""<img src="assets/banner-{l}.png" width="100%" alt="{t('Global Gold and Forex Broker White Paper 2027, by Lin Trades Gold','2027 全球黄金外汇券商白皮书，Lin Trades Gold 发布')}">
 
 <p align="center">{btn('read',d+'/README.md',t('Read the paper','在线阅读'))} {btn('pdf',pdf,t('Download the PDF','下载 PDF'))} {btn('site',p,t('Visit xaulx.com','打开 xaulx.com'))}</p>
 
@@ -535,7 +522,7 @@ def landing(l):
 """
     x+=t(f"""**Who holds the money, how it comes back, and what a gold trade really costs.**
 
-{len(B)} brokers, {nent} companies, {nreg} regulators, {len(CT)} countries and regions. Data as of 31 December 2026. Published by [Lin Trades Gold]({p}).
+{len(B)} brokers, {nent} companies, {nreg} regulators, {len(CT)} countries and regions. Data as of 31 December 2026. Published by Lin Trades Gold.
 
 ## What we found
 
@@ -555,10 +542,10 @@ def landing(l):
 
 [Read the full paper]({d}/README.md)
 
-## Use the tools on xaulx.com
+## Work it out with your own numbers
 """,f"""**钱放在哪、怎么拿回来、做一手黄金到底花多少钱。**
 
-{len(B)} 家券商，{nent} 家公司，{nreg} 个监管机构，{len(CT)} 个国家和地区。数据截至 2026 年 12 月 31 日。发布方：[Lin Trades Gold]({p})。
+{len(B)} 家券商，{nent} 家公司，{nreg} 个监管机构，{len(CT)} 个国家和地区。数据截至 2026 年 12 月 31 日。发布方：Lin Trades Gold。
 
 ## 主要发现
 
@@ -578,14 +565,10 @@ def landing(l):
 
 [阅读全文]({d}/README.md)
 
-## 在 xaulx.com 上用这些工具
+## 用你自己的数字算一算
 """)
     x+=T(t(['Tool','What it answers'],['工具','能回答什么']),[(f'[{c if Z else b}]({p}/{a})',f if Z else e) for a,b,c,e,f in tools])
     x+=t(f"""
-Broker reviews: {' · '.join(f"[{b['name']}]({p}/brokers/{b['slug']})" for b in B if b['slug'] not in NOPAGE)}
-
-By country: {' · '.join(f"[{c['en']}]({p}/brokers/best/{c['slug']})" for c in CT)}
-
 ## Files
 
 | | |
@@ -606,10 +589,6 @@ Text, charts and data: [CC BY 4.0](LICENSE). Credit "Lin Trades Gold" with a lin
 
 <sub>Lin and her team trade gold at EBC Financial Group, one of the brokers in this paper. Some links on {U[8:]} are affiliate links: if you open an account through them, the site may earn a commission at no extra cost to you. This paper is for information and is not investment advice.</sub>
 """,f"""
-券商评测：{' · '.join(f"[{b['name']}]({p}/brokers/{b['slug']})" for b in B if b['slug'] not in NOPAGE)}
-
-按国家和地区看：{' · '.join(f"[{c['zh']}]({p}/brokers/best/{c['slug']})" for c in CT)}
-
 ## 文件
 
 | | |

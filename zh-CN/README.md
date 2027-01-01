@@ -7,7 +7,7 @@
 
 2026 年，散户的杠杆交易变成了一门黄金生意：以黄金为主的金属，占了成交量的约 77% [\[5\]](https://www.financemagnates.com/forex/analysis/2027-outlook-could-gold-capture-85-of-the-cfd-market/)。可是这一行的规则、收费和习惯，都是照着货币对建起来的。货币对波动小，拿着过夜便宜，也不会十个月跌掉三分之一以上。
 
-这份白皮书想弄清楚，这对真正下单的人意味着什么。它按交易者碰到事情的顺序往下走：跟你签约的是哪家公司，出金怎么回来，做一手要花多少、拿着又要花多少，黄金一天走 100 美元的时候会发生什么。券商按名称排列，不排名，不打分，不预测金价。点券商名或国家名，可以打开 [xaulx.com](https://xaulx.com/zh-CN) 上对应的页面，那里的资料会持续更新。
+这份白皮书想弄清楚，这对真正下单的人意味着什么。它按交易者碰到事情的顺序往下走：跟你签约的是哪家公司，出金怎么回来，做一手要花多少、拿着又要花多少，黄金一天走 100 美元的时候会发生什么。券商按名称排列，不排名，不打分，不预测金价。
 
 ## 十个发现
 
@@ -55,8 +55,6 @@ COMEX 期货，美元/盎司 [\[4\]](https://goldoilprice.com/historical/gold/20
 **亚洲在买，美国在卖。** 只算各地区的交易时段，到 11 月为止，亚洲时段黄金累计涨约 20%，美国时段跌约 29% [\[2\]](https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks)。拿着单子过纽约盘的人，和纽约盘之前就平掉的人，做的几乎是两个市场。
 
 **波动上去，保证金也上去。** CME 在 1 月 13 日把黄金期货保证金从固定金额改成百分比，1 月 30 日之后从 6% 提到 8%，2 月第一周提到 9% [\[24\]](https://investinglive.com/commodities/more-on-cme-raises-margins-on-comex-gold-and-silver-futures-after-extreme-volatility-20260205/) [\[25\]](https://www.thinkmarkets.com/uk/trading-academy/commodities/how-to-trade-gold-and-silver-during-extreme-volatility/)。9% 大约是 11 倍杠杆。同一种金属，离岸券商宣传的是 500 倍以上。
-
-**在网站上接着看：** [实时金价](https://xaulx.com/zh-CN/gold-price) · [你所在时区的黄金交易时间](https://xaulx.com/zh-CN/gold-trading-hours)
 
 ## 2. 这一行现在长什么样
 
@@ -106,31 +104,31 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 | 券商 | 国际客户签约的公司 | 所在地 | 牌照或注册号 |
 |---|---|---|---|
 | ACY Securities | ACY Capital LLC | 圣文森特和格林纳丁斯 | 2610 LLC 2022 |
-| [Admirals](https://xaulx.com/zh-CN/brokers/admirals) | Admirals SC Ltd | 塞舌尔 |   |
-| [AvaTrade](https://xaulx.com/zh-CN/brokers/avatrade) | Ava Trade Markets Ltd | 英属维尔京群岛 | SIBA/L/13/1049 |
+| Admirals | Admirals SC Ltd | 塞舌尔 |   |
+| AvaTrade | Ava Trade Markets Ltd | 英属维尔京群岛 | SIBA/L/13/1049 |
 | Capital.com | Capital Com Online Investments Ltd | 巴哈马 | SIA-F245 |
-| [CMC Markets](https://xaulx.com/zh-CN/brokers/cmc-markets) | CMC Markets Bermuda Ltd | 百慕大 |   |
-| [EBC Financial Group](https://xaulx.com/zh-CN/brokers/ebc) | EBC Financial Group (Cayman) Ltd | 开曼群岛 | 2038223 |
-| [Eightcap](https://xaulx.com/zh-CN/brokers/eightcap) | Eightcap Global Ltd | 巴哈马 | SIA-F220 |
-| [Exness](https://xaulx.com/zh-CN/brokers/exness) | Exness (SC) Ltd | 塞舌尔 | SD025 |
-| [FBS](https://xaulx.com/zh-CN/brokers/fbs) | FBS Markets Inc. | 伯利兹 |   |
-| [FOREX.com](https://xaulx.com/zh-CN/brokers/forex-com) | GAIN Global Markets Inc. | 开曼群岛 | 25033 |
-| [FP Markets](https://xaulx.com/zh-CN/brokers/fp-markets) | First Prudential Markets Ltd (Seychelles) | 塞舌尔 | SD130 |
-| [FxPro](https://xaulx.com/zh-CN/brokers/fxpro) | FxPro Global Markets Ltd | 巴哈马 | SIA-F184 |
-| [FXTM](https://xaulx.com/zh-CN/brokers/fxtm) | Exinity Ltd | 毛里求斯 | C113012295 |
-| [HFM](https://xaulx.com/zh-CN/brokers/hfm) | HF Markets (Seychelles) Ltd | 塞舌尔 | SD015 |
-| [IC Markets](https://xaulx.com/zh-CN/brokers/ic-markets) | Raw Trading Ltd | 塞舌尔 | SD018 |
-| [IG](https://xaulx.com/zh-CN/brokers/ig) | IG International Ltd | 百慕大 |   |
-| [OANDA](https://xaulx.com/zh-CN/brokers/oanda) | OANDA Global Markets Ltd | 英属维尔京群岛 | SIBA/L/20/1130 |
-| [Octa](https://xaulx.com/zh-CN/brokers/octa) | Octa Markets Ltd | 科摩罗（莫埃利岛） | T2023320 |
-| [Pepperstone](https://xaulx.com/zh-CN/brokers/pepperstone) | Pepperstone Markets Ltd | 巴哈马 | SIA-F217 |
+| CMC Markets | CMC Markets Bermuda Ltd | 百慕大 |   |
+| EBC Financial Group | EBC Financial Group (Cayman) Ltd | 开曼群岛 | 2038223 |
+| Eightcap | Eightcap Global Ltd | 巴哈马 | SIA-F220 |
+| Exness | Exness (SC) Ltd | 塞舌尔 | SD025 |
+| FBS | FBS Markets Inc. | 伯利兹 |   |
+| FOREX.com | GAIN Global Markets Inc. | 开曼群岛 | 25033 |
+| FP Markets | First Prudential Markets Ltd (Seychelles) | 塞舌尔 | SD130 |
+| FxPro | FxPro Global Markets Ltd | 巴哈马 | SIA-F184 |
+| FXTM | Exinity Ltd | 毛里求斯 | C113012295 |
+| HFM | HF Markets (Seychelles) Ltd | 塞舌尔 | SD015 |
+| IC Markets | Raw Trading Ltd | 塞舌尔 | SD018 |
+| IG | IG International Ltd | 百慕大 |   |
+| OANDA | OANDA Global Markets Ltd | 英属维尔京群岛 | SIBA/L/20/1130 |
+| Octa | Octa Markets Ltd | 科摩罗（莫埃利岛） | T2023320 |
+| Pepperstone | Pepperstone Markets Ltd | 巴哈马 | SIA-F217 |
 | PU Prime | PU Prime Limited | 塞舌尔 | SD050 |
-| [ThinkMarkets](https://xaulx.com/zh-CN/brokers/thinkmarkets) | TF Global Markets Int Ltd | 塞舌尔 | SD060 |
-| [Tickmill](https://xaulx.com/zh-CN/brokers/tickmill) | Tickmill Ltd | 塞舌尔 | SD008 |
-| [TMGM](https://xaulx.com/zh-CN/brokers/tmgm) | Trademax Global Limited | 瓦努阿图 | 40356 |
-| [Vantage](https://xaulx.com/zh-CN/brokers/vantage) | Vantage Global Ltd | 瓦努阿图 | 700271 |
-| [XM](https://xaulx.com/zh-CN/brokers/xm) | XM Global Ltd | 伯利兹 | 8557558 |
-| [XTB](https://xaulx.com/zh-CN/brokers/xtb) | XTB International Ltd | 伯利兹 | 6442514 |
+| ThinkMarkets | TF Global Markets Int Ltd | 塞舌尔 | SD060 |
+| Tickmill | Tickmill Ltd | 塞舌尔 | SD008 |
+| TMGM | Trademax Global Limited | 瓦努阿图 | 40356 |
+| Vantage | Vantage Global Ltd | 瓦努阿图 | 700271 |
+| XM | XM Global Ltd | 伯利兹 | 8557558 |
+| XTB | XTB International Ltd | 伯利兹 | 6442514 |
 
 
 ![签约公司所在地](../charts/contract-places-zh.svg)
@@ -149,21 +147,21 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 
 | 国家或地区 | 当地有散户公司的券商 | 名称 |
 |---|---|---|
-| [美国](https://xaulx.com/zh-CN/brokers/best/united-states) | 2 | FOREX.com、OANDA |
-| [英国](https://xaulx.com/zh-CN/brokers/best/united-kingdom) | 13 | Capital.com、CMC Markets、Eightcap、FOREX.com、FxPro、HFM、IG、OANDA、Pepperstone、Saxo、ThinkMarkets、Tickmill、XTB |
-| [欧盟](https://xaulx.com/zh-CN/brokers/best/european-union) | 18 | Admirals、AvaTrade、Capital.com、CMC Markets、Eightcap、FBS、FP Markets、FxPro、HFM、IC Markets、IG、OANDA、Octa、Pepperstone、Saxo、Tickmill、XM、XTB |
-| [澳大利亚](https://xaulx.com/zh-CN/brokers/best/australia) | 16 | ACY Securities、AvaTrade、Capital.com、CMC Markets、EBC Financial Group、Eightcap、FOREX.com、FP Markets、IC Markets、IG、OANDA、Pepperstone、PU Prime、ThinkMarkets、TMGM、Vantage |
-| [加拿大](https://xaulx.com/zh-CN/brokers/best/canada) | 3 | CMC Markets、FOREX.com、OANDA |
-| [新加坡](https://xaulx.com/zh-CN/brokers/best/singapore) | 4 | CMC Markets、IG、OANDA、Saxo |
-| [日本](https://xaulx.com/zh-CN/brokers/best/japan) | 5 | AvaTrade、IG、OANDA、Saxo、ThinkMarkets |
-| [中国香港](https://xaulx.com/zh-CN/brokers/best/hong-kong) | 1 | Saxo |
-| [阿联酋](https://xaulx.com/zh-CN/brokers/best/uae) | 7 | AvaTrade、Capital.com、HFM、IG、Pepperstone、XM、XTB |
-| [南非](https://xaulx.com/zh-CN/brokers/best/south-africa) | 13 | AvaTrade、EBC Financial Group、Exness、FP Markets、FxPro、FXTM、HFM、Octa、PU Prime、ThinkMarkets、Tickmill、Vantage、XM |
-| [肯尼亚](https://xaulx.com/zh-CN/brokers/best/kenya) | 8 | AvaTrade、Capital.com、Exness、FXTM、HFM、Pepperstone、TMGM、XM |
+| 美国 | 2 | FOREX.com、OANDA |
+| 英国 | 13 | Capital.com、CMC Markets、Eightcap、FOREX.com、FxPro、HFM、IG、OANDA、Pepperstone、Saxo、ThinkMarkets、Tickmill、XTB |
+| 欧盟 | 18 | Admirals、AvaTrade、Capital.com、CMC Markets、Eightcap、FBS、FP Markets、FxPro、HFM、IC Markets、IG、OANDA、Octa、Pepperstone、Saxo、Tickmill、XM、XTB |
+| 澳大利亚 | 16 | ACY Securities、AvaTrade、Capital.com、CMC Markets、EBC Financial Group、Eightcap、FOREX.com、FP Markets、IC Markets、IG、OANDA、Pepperstone、PU Prime、ThinkMarkets、TMGM、Vantage |
+| 加拿大 | 3 | CMC Markets、FOREX.com、OANDA |
+| 新加坡 | 4 | CMC Markets、IG、OANDA、Saxo |
+| 日本 | 5 | AvaTrade、IG、OANDA、Saxo、ThinkMarkets |
+| 中国香港 | 1 | Saxo |
+| 阿联酋 | 7 | AvaTrade、Capital.com、HFM、IG、Pepperstone、XM、XTB |
+| 南非 | 13 | AvaTrade、EBC Financial Group、Exness、FP Markets、FxPro、FXTM、HFM、Octa、PU Prime、ThinkMarkets、Tickmill、Vantage、XM |
+| 肯尼亚 | 8 | AvaTrade、Capital.com、Exness、FXTM、HFM、Pepperstone、TMGM、XM |
 
 另外 13 个一家都没有：马来西亚、印度尼西亚、泰国、越南、菲律宾、印度、中国大陆、台湾、尼日利亚、韩国、土耳其、蒙古、巴西。那里的交易者，只能在本土公司、交易所和第 4 章那些离岸公司之间选。
 
-**在网站上接着看：** [两分钟查一张牌照](https://xaulx.com/zh-CN/brokers/check) · [全部券商评测](https://xaulx.com/zh-CN/brokers/ratings)
+**在网站上接着看：** [查一张牌照](https://xaulx.com/zh-CN/brokers/check)
 
 ## 6. 各地要求什么
 
@@ -191,30 +189,30 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 
 | 国家或地区 | 监管机构 | 规则 |
 |---|---|---|
-| [美国](https://xaulx.com/zh-CN/brokers/best/united-states) | CFTC / NFA | 美国居民不能交易差价合约。现货外汇和贵金属只能在 CFTC/NFA 注册的公司做，大多数国际券商不接受美国客户。另外两条路是 COMEX 黄金期货（GC 和微型 MGC）和黄金 ETF。 |
-| [英国](https://xaulx.com/zh-CN/brokers/best/united-kingdom) | FCA | 可以在 FCA 授权的公司做零售差价合约。零售客户黄金杠杆上限 20 倍，必须有负余额保护，公司倒闭时 FSCS 最多赔 8.5 万英镑。 |
-| [欧盟](https://xaulx.com/zh-CN/brokers/best/european-union) | ESMA + national regulators | 欧盟统一执行 ESMA 规则：零售客户黄金杠杆上限 20 倍，强制负余额保护，投资者赔偿至少 2 万欧元。 |
-| [澳大利亚](https://xaulx.com/zh-CN/brokers/best/australia) | ASIC | ASIC 的差价合约干预令把零售客户黄金杠杆限制在 20 倍以内，并要求负余额保护。 |
-| [加拿大](https://xaulx.com/zh-CN/brokers/best/canada) | CIRO | 杠杆外汇和差价合约必须通过 CIRO 会员交易商；会员倒闭时 CIPF 保护合格账户。 |
-| [新加坡](https://xaulx.com/zh-CN/brokers/best/singapore) | MAS | 差价合约受监管，要找持有 MAS 资本市场服务牌照的公司，并查一下 MAS 投资者警示名单。 |
-| [马来西亚](https://xaulx.com/zh-CN/brokers/best/malaysia) | Securities Commission Malaysia | 马来西亚证监会没有给任何外国外汇券商发过面向本国居民的保证金外汇牌照，并维护投资者警示名单。纳闽（Labuan）牌照属于离岸，没有证监会的保护。 |
-| [印度尼西亚](https://xaulx.com/zh-CN/brokers/best/indonesia) | BAPPEBTI | 本地期货经纪商要有 BAPPEBTI 牌照。2025 年 1 月 10 日起，外汇衍生品改由印尼央行监管，黄金等商品期货仍归 BAPPEBTI。国际券商用离岸公司服务印尼客户。 |
-| [泰国](https://xaulx.com/zh-CN/brokers/best/thailand) | SEC Thailand | 泰国证监会不给离岸外汇券商发牌，并公开警示。本地做黄金的正规渠道是 TFEX 黄金期货和持牌金商。 |
-| [越南](https://xaulx.com/zh-CN/brokers/best/vietnam) |   | 越南没有零售外汇/差价合约券商的牌照制度。国际券商都是用离岸公司服务越南客户，你拿到的保护就是那个离岸监管机构的。 |
-| [菲律宾](https://xaulx.com/zh-CN/brokers/best/philippines) | SEC Philippines | 菲律宾证监会多次公开警示未注册的网上外汇平台；国际券商都用离岸公司服务菲律宾客户。 |
-| [印度](https://xaulx.com/zh-CN/brokers/best/india) | RBI / SEBI | 印度储备银行不允许居民在未经授权的海外平台做外汇，并公布警示名单。合法渠道是交易所的黄金（MCX 期货、黄金 ETF）。 |
-| [日本](https://xaulx.com/zh-CN/brokers/best/japan) | JFSA | 外汇和差价合约公司必须在日本金融厅登记，金融厅会公开警示未登记的海外券商。零售外汇杠杆上限 25 倍，商品差价合约更低。 |
-| [中国香港](https://xaulx.com/zh-CN/brokers/best/hong-kong) | SFC | 杠杆外汇需要 SFC 第 3 类牌照。伦敦金也可以通过金银业贸易场的会员交易，但那不受 SFC 监管。 |
-| [中国大陆](https://xaulx.com/zh-CN/brokers/best/china) | SAFE / CSRC | 中国大陆没有面向居民和境外券商做杠杆外汇、黄金差价合约的牌照，国际券商都是用离岸公司服务大陆客户，没有境内监管的保护。个人每年购汇额度是 5 万美元。境内做黄金的正规渠道是上海黄金交易所和上海期货交易所。 |
-| [台湾](https://xaulx.com/zh-CN/brokers/best/taiwan) | FSC | 杠杆外汇和黄金差价合约由金管会核准的杠杆交易商（多由期货商兼营）在本地提供；境外公司没有获准向当地居民招揽。黄金期货也可以在台湾期货交易所交易。 |
-| [阿联酋](https://xaulx.com/zh-CN/brokers/best/uae) | DFSA / FSRA / CMA | 有三种牌照：DIFC 的 DFSA、ADGM 的 FSRA，以及境内的联邦监管机构，现名资本市场管理局（CMA，原 SCA）。 |
-| [南非](https://xaulx.com/zh-CN/brokers/best/south-africa) | FSCA | 差价合约提供商需要 FSCA 牌照（包括场外衍生品提供商牌照），不少国际券商为南非客户持有。 |
-| [肯尼亚](https://xaulx.com/zh-CN/brokers/best/kenya) | CMA Kenya | 肯尼亚资本市场管理局给网上外汇券商发牌，少数国际券商有肯尼亚公司。 |
-| [尼日利亚](https://xaulx.com/zh-CN/brokers/best/nigeria) | SEC Nigeria | 国际券商用离岸公司服务尼日利亚客户；尼日利亚证监会警示未注册的投资平台。 |
-| [韩国](https://xaulx.com/zh-CN/brokers/best/south-korea) | FSC / FSS | 韩国散户的外汇保证金交易只能通过本国证券和期货公司，保证金至少 10%（约 10 倍杠杆）。海外券商没有获准向韩国居民招揽。黄金也可以在韩国交易所（KRX）黄金市场交易。 |
-| [土耳其](https://xaulx.com/zh-CN/brokers/best/turkey) | SPK (CMB) | 杠杆外汇只能在土耳其资本市场委员会（SPK）持牌的公司做。2017 年起散户杠杆上限 10 倍，新开户有较高的最低入金；外国公司不得招揽土耳其居民，SPK 会封锁无牌网站。 |
-| [蒙古](https://xaulx.com/zh-CN/brokers/best/mongolia) | FRC | 蒙古金融监管委员会（FRC）监管证券公司，并多次提醒公众警惕无牌网上交易平台。国际券商都用离岸公司服务蒙古客户，你拿到的保护就是那个离岸监管机构的。 |
-| [巴西](https://xaulx.com/zh-CN/brokers/best/brazil) | CVM | 巴西证券委员会没有授权外国外汇和差价合约券商招揽巴西居民，并对违规者发出停止令。本地做黄金在 B3 交易所。 |
+| 美国 | CFTC / NFA | 美国居民不能交易差价合约。现货外汇和贵金属只能在 CFTC/NFA 注册的公司做，大多数国际券商不接受美国客户。另外两条路是 COMEX 黄金期货（GC 和微型 MGC）和黄金 ETF。 |
+| 英国 | FCA | 可以在 FCA 授权的公司做零售差价合约。零售客户黄金杠杆上限 20 倍，必须有负余额保护，公司倒闭时 FSCS 最多赔 8.5 万英镑。 |
+| 欧盟 | ESMA + national regulators | 欧盟统一执行 ESMA 规则：零售客户黄金杠杆上限 20 倍，强制负余额保护，投资者赔偿至少 2 万欧元。 |
+| 澳大利亚 | ASIC | ASIC 的差价合约干预令把零售客户黄金杠杆限制在 20 倍以内，并要求负余额保护。 |
+| 加拿大 | CIRO | 杠杆外汇和差价合约必须通过 CIRO 会员交易商；会员倒闭时 CIPF 保护合格账户。 |
+| 新加坡 | MAS | 差价合约受监管，要找持有 MAS 资本市场服务牌照的公司，并查一下 MAS 投资者警示名单。 |
+| 马来西亚 | Securities Commission Malaysia | 马来西亚证监会没有给任何外国外汇券商发过面向本国居民的保证金外汇牌照，并维护投资者警示名单。纳闽（Labuan）牌照属于离岸，没有证监会的保护。 |
+| 印度尼西亚 | BAPPEBTI | 本地期货经纪商要有 BAPPEBTI 牌照。2025 年 1 月 10 日起，外汇衍生品改由印尼央行监管，黄金等商品期货仍归 BAPPEBTI。国际券商用离岸公司服务印尼客户。 |
+| 泰国 | SEC Thailand | 泰国证监会不给离岸外汇券商发牌，并公开警示。本地做黄金的正规渠道是 TFEX 黄金期货和持牌金商。 |
+| 越南 |   | 越南没有零售外汇/差价合约券商的牌照制度。国际券商都是用离岸公司服务越南客户，你拿到的保护就是那个离岸监管机构的。 |
+| 菲律宾 | SEC Philippines | 菲律宾证监会多次公开警示未注册的网上外汇平台；国际券商都用离岸公司服务菲律宾客户。 |
+| 印度 | RBI / SEBI | 印度储备银行不允许居民在未经授权的海外平台做外汇，并公布警示名单。合法渠道是交易所的黄金（MCX 期货、黄金 ETF）。 |
+| 日本 | JFSA | 外汇和差价合约公司必须在日本金融厅登记，金融厅会公开警示未登记的海外券商。零售外汇杠杆上限 25 倍，商品差价合约更低。 |
+| 中国香港 | SFC | 杠杆外汇需要 SFC 第 3 类牌照。伦敦金也可以通过金银业贸易场的会员交易，但那不受 SFC 监管。 |
+| 中国大陆 | SAFE / CSRC | 中国大陆没有面向居民和境外券商做杠杆外汇、黄金差价合约的牌照，国际券商都是用离岸公司服务大陆客户，没有境内监管的保护。个人每年购汇额度是 5 万美元。境内做黄金的正规渠道是上海黄金交易所和上海期货交易所。 |
+| 台湾 | FSC | 杠杆外汇和黄金差价合约由金管会核准的杠杆交易商（多由期货商兼营）在本地提供；境外公司没有获准向当地居民招揽。黄金期货也可以在台湾期货交易所交易。 |
+| 阿联酋 | DFSA / FSRA / CMA | 有三种牌照：DIFC 的 DFSA、ADGM 的 FSRA，以及境内的联邦监管机构，现名资本市场管理局（CMA，原 SCA）。 |
+| 南非 | FSCA | 差价合约提供商需要 FSCA 牌照（包括场外衍生品提供商牌照），不少国际券商为南非客户持有。 |
+| 肯尼亚 | CMA Kenya | 肯尼亚资本市场管理局给网上外汇券商发牌，少数国际券商有肯尼亚公司。 |
+| 尼日利亚 | SEC Nigeria | 国际券商用离岸公司服务尼日利亚客户；尼日利亚证监会警示未注册的投资平台。 |
+| 韩国 | FSC / FSS | 韩国散户的外汇保证金交易只能通过本国证券和期货公司，保证金至少 10%（约 10 倍杠杆）。海外券商没有获准向韩国居民招揽。黄金也可以在韩国交易所（KRX）黄金市场交易。 |
+| 土耳其 | SPK (CMB) | 杠杆外汇只能在土耳其资本市场委员会（SPK）持牌的公司做。2017 年起散户杠杆上限 10 倍，新开户有较高的最低入金；外国公司不得招揽土耳其居民，SPK 会封锁无牌网站。 |
+| 蒙古 | FRC | 蒙古金融监管委员会（FRC）监管证券公司，并多次提醒公众警惕无牌网上交易平台。国际券商都用离岸公司服务蒙古客户，你拿到的保护就是那个离岸监管机构的。 |
+| 巴西 | CVM | 巴西证券委员会没有授权外国外汇和差价合约券商招揽巴西居民，并对违规者发出停止令。本地做黄金在 B3 交易所。 |
 
 # 第三部分：怎么拿回来
 
@@ -249,8 +247,6 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 
 **钱从哪来，回哪去。** 刷卡入的先退回卡上，USDT 入的退回原来的钱包；利润常常走另一条路，多半是银行电汇。选入金方式，其实就是在选出金方式。
 
-**在网站上接着看：** [出金快的券商](https://xaulx.com/zh-CN/brokers/category/fast-withdrawal)
-
 ## 9. 账户周边的收费
 
 多数券商出金不收费。下面是例外和门槛：
@@ -284,8 +280,6 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 | OANDA | 12 个月后每月 10 美元 |
 | XM | 90 天后每月 10 美元 |
 | XTB | 12 个月后每月 10 美元 |
-
-**在网站上接着看：** [换汇费到底收多少](https://xaulx.com/zh-CN/guides/money-management/currency-conversion-fees-trading-account)
 
 # 第四部分：做一手要花多少
 
@@ -340,8 +334,6 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 
 **大家已经挨得很近。** 11 个低点差账户里，有 7 个落在 13.93 到 19.04 美元之间，差距约 5 美元，而这笔仓位值 35.8 万美元。还在宣传「0.0 起」的券商，说的是点差，不是账单。
 
-**在网站上接着看：** [点差成本计算器](https://xaulx.com/zh-CN/tools/spread) · [做一手黄金的全部成本](https://xaulx.com/zh-CN/guides/money-management/cost-of-trading-one-lot-of-gold) · [怎么测自己的点差](https://xaulx.com/zh-CN/guides/money-management/how-to-measure-your-gold-spread)
-
 ## 11. 把单子拿过夜
 
 多数人做多黄金，拿过纽约时间 17:00 就要付钱。这笔费用跟着美国利率走，再加上券商自己的加价。周三那晚通常算三晚。
@@ -374,7 +366,7 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 
 同一个账户，对第一种人合适，对第三种人可能就不合适。每天都平仓的人，看第 10 章；拿单的人，先看这一章，再看免隔夜利息的条件。比如 Exness 和 HFM 都公布了黄金的免息条件，同时写明了使用限制。
 
-**在网站上接着看：** [过夜费计算器](https://xaulx.com/zh-CN/tools/swap) · [为什么有一晚收三倍](https://xaulx.com/zh-CN/guides/money-management/triple-swap-wednesday-gold) · [免息账户怎么运作](https://xaulx.com/zh-CN/guides/regulation/swap-free-gold-account-explained)
+**在网站上接着看：** [过夜费计算器](https://xaulx.com/zh-CN/tools/swap)
 
 # 第五部分：大行情那天
 
@@ -410,13 +402,11 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 
 12 月前 14 个交易日，黄金平均每天从高到低走 102 美元；1 月到 7 月平均约 132 美元 [\[30\]](https://www.ifcmarkets.com/en/historical-data/precious-metals-history/xauusd)。做 0.1 手，12 月里平均一天的反向行情就能把账户用光；做 0.5 手，只要五分之一天。在英国、欧盟、澳大利亚的 20 倍上限下，同样的账户连 0.1 手都开不了：保证金要 1,790 美元。
 
-**在网站上接着看：** [保证金计算器](https://xaulx.com/zh-CN/tools/margin) · [仓位计算器](https://xaulx.com/zh-CN/tools/position-size)
+**在网站上接着看：** [保证金计算器](https://xaulx.com/zh-CN/tools/margin)
 
 ## 13. 数据公布前后会变什么
 
 有三家写明了大数据前后怎么处理黄金杠杆。Exness 提高保证金，折算下来是 1:200 到 1:1000 [\[27\]](https://get.exness.help/hc/en-us/articles/17854173039388-Commodities)。EBC 在非农、通胀和美联储决议前后，杠杆最高 1:100 [\[29\]](https://www.ebc.com/forex/important-notice-notice-on-leverage-adjustments-during-pmt)。XM 写明杠杆不变 [\[28\]](https://www.xm.com/stable-leverage)。手里有单的时候提高保证金，效果等于账户变小，而且就发生在行情来之前。
-
-**在网站上接着看：** [财经日历](https://xaulx.com/zh-CN/calendar)
 
 ## 14. 周末的黄金
 
@@ -434,8 +424,6 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 | 已宣布，日期未定 | 波兰对差价合约的新限制 [\[14\]](https://liquidityfinder.com/news/polands-knf-prepares-new-cfd-product-intervention-as-xtb-shares-fall-175) |
 | 2026 年 9 月 25 日征求意见结束 | 巴哈马修改散户保证金规则 [\[17\]](https://www.fxbrokertrust.com/insights/maslicensed-vs-offshore-forex-brokers-in-singapore) |
 
-**在网站上接着看：** [财经日历](https://xaulx.com/zh-CN/calendar) · [每日黄金简报](https://xaulx.com/zh-CN/daily)
-
 ## 16. 问任何一家券商的八个问题
 
 1. 我的协议上，公司全名是什么？
@@ -447,92 +435,88 @@ Finance Magnates Intelligence 跟踪 265 家券商，共 1,770 万个活跃账�
 7. 一手拿一晚多少钱？有没有免息，免几晚？
 8. 大数据之前保证金会不会变？跌到多少会被平仓？
 
-前两个问题，用[牌照查询](https://xaulx.com/zh-CN/brokers/check)两分钟就能答。
-
-**在网站上接着看：** [按你的国家找券商](https://xaulx.com/zh-CN/brokers/match) · [券商逐项对比](https://xaulx.com/zh-CN/brokers)
-
 # 逐家档案
 
 
 **ACY Securities**。澳大利亚悉尼。首次入金 50 美元起。平台：MT4、MT5、自有平台。  
 公司：ACY Securities Pty Ltd (ASIC, AFSL 403863); ACY Capital LLC (SVG FSA, 2610 LLC 2022)。
 
-**[Admirals](https://xaulx.com/zh-CN/brokers/admirals)**。2001 年成立，爱沙尼亚塔林。首次入金 25 美元起。平台：MT4、MT5、自有平台。  
+**Admirals**。2001 年成立，爱沙尼亚塔林。首次入金 25 美元起。平台：MT4、MT5、自有平台。  
 公司：Admirals Europe Ltd (CySEC, 201/13); Admirals SC Ltd (FSA Seychelles)。
 
-**[AvaTrade](https://xaulx.com/zh-CN/brokers/avatrade)**。2006 年成立，爱尔兰都柏林。首次入金 100 美元起。平台：MT4、MT5、自有平台。  
+**AvaTrade**。2006 年成立，爱尔兰都柏林。首次入金 100 美元起。平台：MT4、MT5、自有平台。  
 公司：AVA Trade EU Ltd (CBI, C53877); Ava Capital Markets Australia Pty Ltd (ASIC, AFSL 406684); Ava Trade Japan K.K. (JFSA, 1662); Ava Capital Markets (Pty) Ltd (FSCA, FSP 45984); Ava Trade Middle East Ltd (FSRA, 190018); Ava Trade Markets Ltd (FSC BVI, SIBA/L/13/1049); Ava Trade Kenya Ltd (CMA Kenya, 262)。
 
 **Capital.com**。2016 年成立。首次入金 10 美元起。平台：MT4、MT5、TradingView、自有平台。  
 公司：Capital Com (UK) Ltd (FCA, FRN 793714); Capital Com SV Investments Ltd (CySEC, 319/17); Capital Com Australia Pty Ltd (ASIC, AFSL 513393); Capital Com Mena Securities Trading LLC (CMA UAE, 20200000176); CC Kenya Securities Ltd (CMA Kenya, 244); Capital Com Online Investments Ltd (SCB, SIA-F245)。
 
-**[CMC Markets](https://xaulx.com/zh-CN/brokers/cmc-markets)**。1989 年成立，英国伦敦，上市公司，LSE: CMCX。平台：MT4、TradingView、自有平台。  
+**CMC Markets**。1989 年成立，英国伦敦，上市公司，LSE: CMCX。平台：MT4、TradingView、自有平台。  
 公司：CMC Markets UK plc (FCA, FRN 173730); CMC Markets Germany GmbH (BaFin, 154814); CMC Markets Asia Pacific Pty Ltd (ASIC, AFSL 238054); CMC Markets Singapore Pte Ltd (MAS); CMC Markets Canada Inc (CIRO); CMC Markets Bermuda Ltd (BMA)。
 
-**[EBC Financial Group](https://xaulx.com/zh-CN/brokers/ebc)**。2020 年成立，英国伦敦。平台：MT4、MT5。  
+**EBC Financial Group**。2020 年成立，英国伦敦。平台：MT4、MT5。  
 公司：EBC Financial Group (UK) Ltd (FCA, FRN 927552，不服务散户); EBC Financial Group (Australia) Pty Ltd (ASIC, 500991); EBC Financial Group (Cayman) Ltd (CIMA, 2038223); EBC Financial (MU) Ltd (FSC Mauritius, GB24203273); EBC Financial Group (SVG) LLC (SVG FSA, 353 LLC 2020); EBC Financial Group (Comoros) Ltd (OFA Comoros, L 15637/EFGC); EBC Financial Group SA (Pty) Ltd (FSCA, FSP 51541)。
 
-**[Eightcap](https://xaulx.com/zh-CN/brokers/eightcap)**。2009 年成立，澳大利亚墨尔本。首次入金 100 美元起。平台：MT4、MT5、TradingView。  
+**Eightcap**。2009 年成立，澳大利亚墨尔本。首次入金 100 美元起。平台：MT4、MT5、TradingView。  
 公司：Eightcap Pty Ltd (ASIC, AFSL 391441); Eightcap Group Ltd (FCA, FRN 921296); Eightcap EU Ltd (CySEC, 246/14); Eightcap Global Ltd (SCB, SIA-F220); Eightcap International Ltd (FSA Seychelles, SD100); Eightcap International Trading (FSC Mauritius, GB25204603)。
 
-**[Exness](https://xaulx.com/zh-CN/brokers/exness)**。2008 年成立，塞浦路斯利马索尔。首次入金 10 美元起。平台：MT4、MT5、自有平台。  
+**Exness**。2008 年成立，塞浦路斯利马索尔。首次入金 10 美元起。平台：MT4、MT5、自有平台。  
 公司：Exness (Cy) Ltd (CySEC, 178/12，不服务散户); Exness (UK) Ltd (FCA, FRN 730729，不服务散户); Exness ZA (Pty) Ltd (FSCA, FSP 51024); Exness (KE) Ltd (CMA Kenya, 162); Exness (SC) Ltd (FSA Seychelles, SD025); Exness (VG) Ltd (FSC BVI, SIBA/L/20/1133); Exness (MU) Ltd (FSC Mauritius, GB20025294，不服务散户); Exness (BZ) Ltd (FSC Belize, 9110312)。
 
-**[FBS](https://xaulx.com/zh-CN/brokers/fbs)**。2009 年成立，塞浦路斯利马索尔。首次入金 5 美元起。平台：MT4、MT5、自有平台。  
+**FBS**。2009 年成立，塞浦路斯利马索尔。首次入金 5 美元起。平台：MT4、MT5、自有平台。  
 公司：Tradestone Limited (CySEC, 331/17); FBS Markets Inc. (FSC Belize)。
 
-**[FOREX.com](https://xaulx.com/zh-CN/brokers/forex-com)**。2001 年成立，美国新泽西，上市公司，NASDAQ: SNEX (StoneX)。首次入金 100 美元起。平台：MT4、MT5、TradingView、自有平台。  
+**FOREX.com**。2001 年成立，美国新泽西，上市公司，NASDAQ: SNEX (StoneX)。首次入金 100 美元起。平台：MT4、MT5、TradingView、自有平台。  
 公司：GAIN Capital Group LLC (CFTC); StoneX Financial Ltd (FCA, FRN 446717); StoneX Financial Pty Ltd (ASIC); GAIN Capital - FOREX.com Canada (CIRO); GAIN Global Markets Inc. (CIMA, 25033)。
 
-**[FP Markets](https://xaulx.com/zh-CN/brokers/fp-markets)**。2005 年成立，澳大利亚悉尼。首次入金 100 美元起。平台：MT4、MT5、cTrader、TradingView。  
+**FP Markets**。2005 年成立，澳大利亚悉尼。首次入金 100 美元起。平台：MT4、MT5、cTrader、TradingView。  
 公司：First Prudential Markets Pty Ltd (ASIC, AFSL 286354); First Prudential Markets Ltd (CySEC, 371/18); FP Markets (Pty) Ltd (FSCA, FSP 50926); First Prudential Markets Ltd (Seychelles) (FSA Seychelles, SD130)。
 
-**[FxPro](https://xaulx.com/zh-CN/brokers/fxpro)**。2006 年成立，英国伦敦。首次入金 100 美元起。平台：MT4、MT5、cTrader、自有平台。  
+**FxPro**。2006 年成立，英国伦敦。首次入金 100 美元起。平台：MT4、MT5、cTrader、自有平台。  
 公司：FxPro UK Limited (FCA, FRN 509956); FxPro Financial Services Ltd (CySEC, 078/07); FxPro Financial Services Ltd (South Africa) (FSCA, FSP 45052); FxPro Global Markets Ltd (SCB, SIA-F184)。
 
-**[FXTM](https://xaulx.com/zh-CN/brokers/fxtm)**。2011 年成立，塞浦路斯利马索尔。首次入金 200 美元起。平台：MT4、MT5、自有平台。  
+**FXTM**。2011 年成立，塞浦路斯利马索尔。首次入金 200 美元起。平台：MT4、MT5、自有平台。  
 公司：Exinity Capital East Africa Ltd (CMA Kenya, 135); Exinity Ltd (FSC Mauritius, C113012295); Exinity Ltd (FSCA, FSP 50320)。
 
-**[HFM](https://xaulx.com/zh-CN/brokers/hfm)**。2010 年成立，塞浦路斯利马索尔。平台：MT4、MT5、自有平台。  
+**HFM**。2010 年成立，塞浦路斯利马索尔。平台：MT4、MT5、自有平台。  
 公司：HF Markets (UK) Ltd (FCA, FRN 801701); HF Markets (Europe) Ltd (CySEC, 183/12); HF Markets SA (PTY) Ltd (FSCA, FSP 46632); HF Markets (DIFC) Ltd (DFSA, F004885); HF Markets (Seychelles) Ltd (FSA Seychelles, SD015); HF Markets (SV) Ltd (SVG FSA, 22747 IBC 2015); HFM Investments Ltd (CMA Kenya, 155)。
 
-**[IC Markets](https://xaulx.com/zh-CN/brokers/ic-markets)**。2007 年成立，澳大利亚悉尼。首次入金 200 美元起。平台：MT4、MT5、cTrader、TradingView。  
+**IC Markets**。2007 年成立，澳大利亚悉尼。首次入金 200 美元起。平台：MT4、MT5、cTrader、TradingView。  
 公司：International Capital Markets Pty Ltd (ASIC, AFSL 335692); IC Markets (EU) Ltd (CySEC, 362/18); Raw Trading Ltd (FSA Seychelles, SD018); IC Markets Ltd (SCB)。
 
-**[IG](https://xaulx.com/zh-CN/brokers/ig)**。1974 年成立，英国伦敦，上市公司，LSE: IGG。平台：MT4、TradingView、自有平台。  
+**IG**。1974 年成立，英国伦敦，上市公司，LSE: IGG。平台：MT4、TradingView、自有平台。  
 公司：IG Markets Ltd (FCA, FRN 195355); IG Europe GmbH (BaFin); IG Markets Ltd (Australia) (ASIC); IG Asia Pte Ltd (MAS); IG Securities Ltd (JFSA); IG Bank S.A. (FINMA); IG Limited (Dubai) (DFSA); IG International Ltd (BMA)。
 
-**[OANDA](https://xaulx.com/zh-CN/brokers/oanda)**。1996 年成立，美国纽约。平台：MT4、MT5、TradingView、自有平台。  
+**OANDA**。1996 年成立，美国纽约。平台：MT4、MT5、TradingView、自有平台。  
 公司：OANDA Corporation (CFTC, NFA 0325821); OANDA Europe Ltd (FCA, FRN 542574); OANDA Australia Pty Ltd (ASIC, AFSL 412981); OANDA Asia Pacific Pte Ltd (MAS); OANDA (Canada) Corporation ULC (CIRO); OANDA Japan Co., Ltd. (JFSA, 関東財務局長（金商）第2137号); OANDA Global Markets Ltd (FSC BVI, SIBA/L/20/1130); OANDA TMS Brokers S.A. (KNF, KPWiG-4021-54-1/2004)。
 
-**[Octa](https://xaulx.com/zh-CN/brokers/octa)**。2011 年成立，塞浦路斯利马索尔。首次入金 25 美元起。平台：MT4、MT5、自有平台。  
+**Octa**。2011 年成立，塞浦路斯利马索尔。首次入金 25 美元起。平台：MT4、MT5、自有平台。  
 公司：Octa Markets Cyprus Ltd (CySEC, 372/18); Orinoco Capital (Pty) Ltd (FSCA, FSP 51913); Octa Markets Ltd (MISA, T2023320)。
 
-**[Pepperstone](https://xaulx.com/zh-CN/brokers/pepperstone)**。2010 年成立，澳大利亚墨尔本。平台：MT4、MT5、cTrader、TradingView。  
+**Pepperstone**。2010 年成立，澳大利亚墨尔本。平台：MT4、MT5、cTrader、TradingView。  
 公司：Pepperstone Group Ltd (ASIC, AFSL 414530); Pepperstone Ltd (FCA, FRN 684312); Pepperstone EU Ltd (CySEC, 388/20); Pepperstone GmbH (BaFin); Pepperstone Financial Services (DIFC) Ltd (DFSA, F004356); Pepperstone Markets Kenya (CMA Kenya); Pepperstone Markets Ltd (SCB, SIA-F217)。
 
 **PU Prime**。首次入金 20 美元起。平台：MT4、MT5、自有平台。  
 公司：PU Prime Trading Pty Ltd (ASIC, AFSL 410681); PU Prime (FSCA, FSP 52218); PU Prime (FSC Mauritius, GB23202672); PU Prime Limited (FSA Seychelles, SD050)。
 
-**[Saxo](https://xaulx.com/zh-CN/brokers/saxo)**。1992 年成立，丹麦哥本哈根。平台：TradingView、自有平台。  
+**Saxo**。1992 年成立，丹麦哥本哈根。平台：TradingView、自有平台。  
 公司：Saxo Bank A/S (Danish FSA, 1149); Saxo Capital Markets UK Ltd (FCA); Saxo Capital Markets Pte Ltd (MAS); Saxo Capital Markets HK Ltd (SFC, CE AVD061); Saxo Bank (Schweiz) AG (FINMA); Saxo Bank Securities Ltd (JFSA)。
 
-**[ThinkMarkets](https://xaulx.com/zh-CN/brokers/thinkmarkets)**。2010 年成立，英国伦敦。平台：MT4、MT5、TradingView、自有平台。  
+**ThinkMarkets**。2010 年成立，英国伦敦。平台：MT4、MT5、TradingView、自有平台。  
 公司：TF Global Markets (UK) Ltd (FCA); TF Global Markets (Aust) Pty Ltd (ASIC, AFSL 424700); TF Global Markets (South Africa) (FSCA); ThinkMarkets Japan (JFSA); TF Global Markets Int Ltd (FSA Seychelles, SD060)。
 
-**[Tickmill](https://xaulx.com/zh-CN/brokers/tickmill)**。2014 年成立，英国伦敦。首次入金 100 美元起。平台：MT4、MT5、TradingView。  
+**Tickmill**。2014 年成立，英国伦敦。首次入金 100 美元起。平台：MT4、MT5、TradingView。  
 公司：Tickmill UK Ltd (FCA, FRN 717270); Tickmill Europe Ltd (CySEC, 278/15); Tickmill South Africa (Pty) Ltd (FSCA, FSP 49464); Tickmill Ltd (FSA Seychelles, SD008)。
 
-**[TMGM](https://xaulx.com/zh-CN/brokers/tmgm)**。2013 年成立，澳大利亚悉尼。首次入金 100 美元起。平台：MT4、MT5。  
+**TMGM**。2013 年成立，澳大利亚悉尼。首次入金 100 美元起。平台：MT4、MT5。  
 公司：Trademax Australia Limited (ASIC, AFSL 436416); Trademax Global Limited (VFSC, 40356); TMGM (Kenya) (CMA Kenya, 219); TMGM (Mauritius) (FSC Mauritius, GB22201012)。
 
-**[Vantage](https://xaulx.com/zh-CN/brokers/vantage)**。2009 年成立，澳大利亚悉尼。首次入金 50 美元起。平台：MT4、MT5、TradingView、自有平台。  
+**Vantage**。2009 年成立，澳大利亚悉尼。首次入金 50 美元起。平台：MT4、MT5、TradingView、自有平台。  
 公司：Vantage Global Prime Pty Ltd (ASIC, AFSL 428901); Vantage Global Prime LLP (FCA, OC376560，不服务散户); Vantage Markets (Pty) Ltd (FSCA, 51268); Vantage International Group Ltd (CIMA, SIBL 1383491); Vantage Global Ltd (VFSC, 700271)。
 
-**[XM](https://xaulx.com/zh-CN/brokers/xm)**。2009 年成立，塞浦路斯利马索尔。首次入金 5 美元起。平台：MT4、MT5、自有平台。  
+**XM**。2009 年成立，塞浦路斯利马索尔。首次入金 5 美元起。平台：MT4、MT5、自有平台。  
 公司：Trading Point of Financial Instruments Ltd (CySEC, 120/10); Trading Point MENA Ltd (DFSA, F003484); XM Global Ltd (FSC Belize, 8557558); XM ZA (Pty) Ltd (FSCA, FSP 49976); TPXMGLOBAL Kenya Ltd (CMA Kenya, 233); XM International MU Ltd (FSC Mauritius, GB23202700); XM (SC) Ltd (FSA Seychelles, SD190); XM (BVI) Ltd (FSC BVI, SIBA/L/25/1182)。
 
-**[XTB](https://xaulx.com/zh-CN/brokers/xtb)**。2002 年成立，波兰华沙，上市公司，WSE: XTB。平台：自有平台。  
+**XTB**。2002 年成立，波兰华沙，上市公司，WSE: XTB。平台：自有平台。  
 公司：XTB S.A. (KNF); XTB Ltd (UK) (FCA, FRN 522157); XTB Ltd (Cyprus) (CySEC, 169/12); XTB MENA Ltd (DFSA, F006316); XTB International Ltd (FSC Belize, 6442514)。
 
 # 这份白皮书怎么做的

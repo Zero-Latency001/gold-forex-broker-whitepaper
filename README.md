@@ -1,4 +1,4 @@
-<a href="https://xaulx.com"><img src="assets/banner-en.png" width="100%" alt="Global Gold and Forex Broker White Paper 2027, by Lin Trades Gold"></a>
+<img src="assets/banner-en.png" width="100%" alt="Global Gold and Forex Broker White Paper 2027, by Lin Trades Gold">
 
 <p align="center"><a href="en/README.md"><img src="assets/btn-read-en.png" height="44" alt="Read the paper"></a> <a href="pdf/Gold-Broker-White-Paper-2027-en.pdf"><img src="assets/btn-pdf-en.png" height="44" alt="Download the PDF"></a> <a href="https://xaulx.com"><img src="assets/btn-site-en.png" height="44" alt="Visit xaulx.com"></a></p>
 
@@ -8,7 +8,7 @@
 
 **Who holds the money, how it comes back, and what a gold trade really costs.**
 
-27 brokers, 140 companies, 29 regulators, 24 countries and regions. Data as of 31 December 2026. Published by [Lin Trades Gold](https://xaulx.com).
+27 brokers, 140 companies, 29 regulators, 24 countries and regions. Data as of 31 December 2026. Published by Lin Trades Gold.
 
 ## What we found
 
@@ -28,22 +28,13 @@
 
 [Read the full paper](en/README.md)
 
-## Use the tools on xaulx.com
+## Work it out with your own numbers
 
 | Tool | What it answers |
 |---|---|
 | [Licence check](https://xaulx.com/brokers/check) | Which company and which regulator stand behind a broker |
-| [Broker finder](https://xaulx.com/brokers/match) | Answer a few questions, see the brokers that fit your country |
-| [Spread cost](https://xaulx.com/tools/spread) | What the spread costs on your lot size |
 | [Overnight cost](https://xaulx.com/tools/swap) | What you pay for each night |
 | [Margin](https://xaulx.com/tools/margin) | How much money one trade ties up |
-| [Position size](https://xaulx.com/tools/position-size) | How many lots fit your account |
-| [Gold price](https://xaulx.com/gold-price) | Live price in your currency |
-| [Calendar](https://xaulx.com/calendar) | Jobs, inflation and Fed dates |
-
-Broker reviews: [Admirals](https://xaulx.com/brokers/admirals) · [AvaTrade](https://xaulx.com/brokers/avatrade) · [CMC Markets](https://xaulx.com/brokers/cmc-markets) · [EBC Financial Group](https://xaulx.com/brokers/ebc) · [Eightcap](https://xaulx.com/brokers/eightcap) · [Exness](https://xaulx.com/brokers/exness) · [FBS](https://xaulx.com/brokers/fbs) · [FOREX.com](https://xaulx.com/brokers/forex-com) · [FP Markets](https://xaulx.com/brokers/fp-markets) · [FxPro](https://xaulx.com/brokers/fxpro) · [FXTM](https://xaulx.com/brokers/fxtm) · [HFM](https://xaulx.com/brokers/hfm) · [IC Markets](https://xaulx.com/brokers/ic-markets) · [IG](https://xaulx.com/brokers/ig) · [OANDA](https://xaulx.com/brokers/oanda) · [Octa](https://xaulx.com/brokers/octa) · [Pepperstone](https://xaulx.com/brokers/pepperstone) · [Saxo](https://xaulx.com/brokers/saxo) · [ThinkMarkets](https://xaulx.com/brokers/thinkmarkets) · [Tickmill](https://xaulx.com/brokers/tickmill) · [TMGM](https://xaulx.com/brokers/tmgm) · [Vantage](https://xaulx.com/brokers/vantage) · [XM](https://xaulx.com/brokers/xm) · [XTB](https://xaulx.com/brokers/xtb)
-
-By country: [United States](https://xaulx.com/brokers/best/united-states) · [United Kingdom](https://xaulx.com/brokers/best/united-kingdom) · [EU / EEA](https://xaulx.com/brokers/best/european-union) · [Australia](https://xaulx.com/brokers/best/australia) · [Canada](https://xaulx.com/brokers/best/canada) · [Singapore](https://xaulx.com/brokers/best/singapore) · [Malaysia](https://xaulx.com/brokers/best/malaysia) · [Indonesia](https://xaulx.com/brokers/best/indonesia) · [Thailand](https://xaulx.com/brokers/best/thailand) · [Vietnam](https://xaulx.com/brokers/best/vietnam) · [Philippines](https://xaulx.com/brokers/best/philippines) · [India](https://xaulx.com/brokers/best/india) · [Japan](https://xaulx.com/brokers/best/japan) · [Hong Kong, China](https://xaulx.com/brokers/best/hong-kong) · [China (mainland)](https://xaulx.com/brokers/best/china) · [Taiwan](https://xaulx.com/brokers/best/taiwan) · [UAE](https://xaulx.com/brokers/best/uae) · [South Africa](https://xaulx.com/brokers/best/south-africa) · [Kenya](https://xaulx.com/brokers/best/kenya) · [Nigeria](https://xaulx.com/brokers/best/nigeria) · [South Korea](https://xaulx.com/brokers/best/south-korea) · [Turkey](https://xaulx.com/brokers/best/turkey) · [Mongolia](https://xaulx.com/brokers/best/mongolia) · [Brazil](https://xaulx.com/brokers/best/brazil)
 
 ## Files
 
