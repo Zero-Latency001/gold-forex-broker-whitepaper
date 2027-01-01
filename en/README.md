@@ -56,7 +56,7 @@ Three things stand out.
 
 **Margins followed volatility up.** CME moved gold futures from fixed dollar margins to a percentage on 13 January, raised it from 6% to 8% after 30 January, and to 9% in the first week of February [\[24\]](https://investinglive.com/commodities/more-on-cme-raises-margins-on-comex-gold-and-silver-futures-after-extreme-volatility-20260205/) [\[25\]](https://www.thinkmarkets.com/uk/trading-academy/commodities/how-to-trade-gold-and-silver-during-extreme-volatility/). Nine per cent is leverage of about 11:1. Offshore brokers were advertising 500:1 and more on the same metal.
 
-**On the site: ** [Live gold price](https://xaulx.com/gold-price) · [Gold trading hours in your time zone](https://xaulx.com/gold-trading-hours)
+**On the site:** [Live gold price](https://xaulx.com/gold-price) · [Gold trading hours in your time zone](https://xaulx.com/gold-trading-hours)
 
 ## 2. The industry around it
 
@@ -163,7 +163,7 @@ For each country and region we counted how many of the 27 brokers run a retail c
 
 In the other 13 there is none: Malaysia, Indonesia, Thailand, Vietnam, Philippines, India, China (mainland), Taiwan, Nigeria, South Korea, Turkey, Mongolia, Brazil. Traders there choose between local firms, exchanges and the offshore companies in chapter 4.
 
-**On the site: ** [Look up a licence in two minutes](https://xaulx.com/brokers/check) · [All broker reviews](https://xaulx.com/brokers/ratings)
+**On the site:** [Look up a licence in two minutes](https://xaulx.com/brokers/check) · [All broker reviews](https://xaulx.com/brokers/ratings)
 
 ## 6. What each place requires
 
@@ -249,7 +249,7 @@ A withdrawal has two parts. The broker handles the request. Then a bank, card ne
 
 **Money goes back the way it came.** Card deposits return to the card first, USDT to the wallet it came from. Profit often takes a different route, usually a bank wire. Choosing a deposit method is choosing a withdrawal method.
 
-**On the site: ** [Brokers with fast withdrawals](https://xaulx.com/brokers/category/fast-withdrawal)
+**On the site:** [Brokers with fast withdrawals](https://xaulx.com/brokers/category/fast-withdrawal)
 
 ## 9. The fees around the account
 
@@ -285,7 +285,7 @@ An account left alone can cost money too:
 | XM | $10 a month after 90 days |
 | XTB | $10 a month after 12 months |
 
-**On the site: ** [What currency conversion costs you](https://xaulx.com/guides/money-management/currency-conversion-fees-trading-account)
+**On the site:** [What currency conversion costs you](https://xaulx.com/guides/money-management/currency-conversion-fees-trading-account)
 
 # Part IV. What a trade costs
 
@@ -340,7 +340,7 @@ One standard lot is 100 ounces, so a spread of $0.10 costs $10. Two outside test
 
 **The field has closed up.** Seven of the 11 low-spread accounts sit between $13.93 and $19.04, a gap of about $5 on a position worth $358,000. Brokers that still advertise "from 0.0" are describing the spread, not the bill.
 
-**On the site: ** [Spread cost calculator](https://xaulx.com/tools/spread) · [The full cost of one lot](https://xaulx.com/guides/money-management/cost-of-trading-one-lot-of-gold) · [Measure your own spread](https://xaulx.com/guides/money-management/how-to-measure-your-gold-spread)
+**On the site:** [Spread cost calculator](https://xaulx.com/tools/spread) · [The full cost of one lot](https://xaulx.com/guides/money-management/cost-of-trading-one-lot-of-gold) · [Measure your own spread](https://xaulx.com/guides/money-management/how-to-measure-your-gold-spread)
 
 ## 11. Keeping the trade overnight
 
@@ -374,7 +374,7 @@ Most gold traders pay to hold a long position past 17:00 New York time. The char
 
 The same account can be the right one for the first trader and the wrong one for the third. Someone who closes every day should look at chapter 10. Someone who holds should look at this chapter first, and at swap-free terms: Exness and HFM, for example, publish swap-free conditions for gold, with limits on how they are used.
 
-**On the site: ** [Overnight cost calculator](https://xaulx.com/tools/swap) · [The night that counts three times](https://xaulx.com/guides/money-management/triple-swap-wednesday-gold) · [How swap-free accounts work](https://xaulx.com/guides/regulation/swap-free-gold-account-explained)
+**On the site:** [Overnight cost calculator](https://xaulx.com/tools/swap) · [The night that counts three times](https://xaulx.com/guides/money-management/triple-swap-wednesday-gold) · [How swap-free accounts work](https://xaulx.com/guides/regulation/swap-free-gold-account-explained)
 
 # Part V. The big days
 
@@ -410,13 +410,13 @@ Traders compare these levels a lot. They matter less than the lot size. With $1,
 
 Gold's daily range averaged $102 in the first 14 sessions of December and about $132 from January to July [\[30\]](https://www.ifcmarkets.com/en/historical-data/precious-metals-history/xauusd). At 0.1 lot, one average December day against you uses up the account. At 0.5 lot it takes a fifth of a day. Under the 20:1 cap of the UK, the EU and Australia the same account could not open 0.1 lot at all: the margin would be $1,790.
 
-**On the site: ** [Margin calculator](https://xaulx.com/tools/margin) · [Position size calculator](https://xaulx.com/tools/position-size)
+**On the site:** [Margin calculator](https://xaulx.com/tools/margin) · [Position size calculator](https://xaulx.com/tools/position-size)
 
 ## 13. What changes around the news
 
 Three brokers publish what they do to gold leverage around major releases. Exness raises the margin, working out at 1:200 to 1:1000 [\[27\]](https://get.exness.help/hc/en-us/articles/17854173039388-Commodities). EBC caps leverage at 1:100 around US jobs, inflation and Federal Reserve decisions [\[29\]](https://www.ebc.com/forex/important-notice-notice-on-leverage-adjustments-during-pmt). XM states that its leverage stays the same [\[28\]](https://www.xm.com/stable-leverage). A higher margin on an open trade has the same effect as a smaller account, and it arrives shortly before the move.
 
-**On the site: ** [Economic calendar](https://xaulx.com/calendar)
+**On the site:** [Economic calendar](https://xaulx.com/calendar)
 
 ## 14. Gold at the weekend
 
@@ -434,7 +434,7 @@ In April CMC Markets opened a weekend gold contract. In July Vantage started a r
 | Announced, no date | New Polish limits on CFDs [\[14\]](https://liquidityfinder.com/news/polands-knf-prepares-new-cfd-product-intervention-as-xtb-shares-fall-175) |
 | Consultation closed 25 Sep 2026 | Bahamas changes to retail margin rules [\[17\]](https://www.fxbrokertrust.com/insights/maslicensed-vs-offshore-forex-brokers-in-singapore) |
 
-**On the site: ** [Economic calendar](https://xaulx.com/calendar) · [Daily gold brief](https://xaulx.com/daily)
+**On the site:** [Economic calendar](https://xaulx.com/calendar) · [Daily gold brief](https://xaulx.com/daily)
 
 ## 16. Eight questions for any broker
 
@@ -449,7 +449,7 @@ In April CMC Markets opened a weekend gold contract. In July Vantage started a r
 
 The first two take two minutes with the [licence check](https://xaulx.com/brokers/check).
 
-**On the site: ** [Find a broker for your country](https://xaulx.com/brokers/match) · [Compare brokers side by side](https://xaulx.com/brokers)
+**On the site:** [Find a broker for your country](https://xaulx.com/brokers/match) · [Compare brokers side by side](https://xaulx.com/brokers)
 
 # The brokers, one by one
 

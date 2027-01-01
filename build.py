@@ -45,7 +45,7 @@ NEXT={1:[('gold-price','Live gold price','实时金价'),('gold-trading-hours','
 def addnext(x,Z):
     L=x.split('\n'); base=U+('/zh-CN' if Z else ''); out=[]; cur=None
     def flush():
-        if cur in NEXT: out.extend(['**'+('在网站上接着看：' if Z else 'On the site: ')+'** '+(' · '.join(f'[{z if Z else e}]({base}/{p})' for p,e,z in NEXT[cur])),''])
+        if cur in NEXT: out.extend(['**'+('在网站上接着看：' if Z else 'On the site:')+'** '+(' · '.join(f'[{z if Z else e}]({base}/{p})' for p,e,z in NEXT[cur])),''])
     for l in L:
         if l.startswith(('# ','## ')):
             flush(); cur=int(l[3:].split('.')[0]) if l.startswith('## ') and l[3:].split('.')[0].isdigit() else None
