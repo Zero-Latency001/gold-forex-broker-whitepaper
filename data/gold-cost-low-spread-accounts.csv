@@ -1,0 +1,12 @@
+broker,account,spread_usd_per_oz,commission_usd_round_turn,total_usd_per_lot
+AvaTrade,CFD MT5,0.3557,0,35.57
+Eightcap,Raw,0.1622,7,23.22
+Fintrix,Zero,0.1602,0,16.02
+FP Markets,Raw,0.0945,6,15.45
+Global Prime,Raw,0.081,7,15.1
+IC Markets,Raw Spread,0.0854,7,15.54
+IG,CFD MT4,0.37,0,37.0
+Pepperstone,Razor,0.1204,7,19.04
+TabTrade,Edge,0.1323,7,20.23
+Tickmill,Raw,0.1157,6,17.57
+TMGM,Edge,0.0893,5,13.93

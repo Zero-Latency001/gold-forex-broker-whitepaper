@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this paper or its data, please cite it as below."
+title: "Global Gold and Forex Broker White Paper 2027"
+type: report
+authors:
+  - name: "Lin Trades Gold"
+    website: "https://xaulx.com"
+version: "1.0"
+date-released: "2027-01-01"
+url: "https://xaulx.com"
+license: CC-BY-4.0
+keywords: [gold, XAUUSD, forex, CFD, brokers, regulation, spreads, swap, withdrawals]

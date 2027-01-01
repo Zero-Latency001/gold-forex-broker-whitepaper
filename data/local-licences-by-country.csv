@@ -1,0 +1,25 @@
+country,brokers_with_local_retail_company,names
+United States,2,FOREX.com; OANDA
+United Kingdom,13,Capital.com; CMC Markets; Eightcap; FOREX.com; FxPro; HFM; IG; OANDA; Pepperstone; Saxo; ThinkMarkets; Tickmill; XTB
+EU / EEA,18,Admirals; AvaTrade; Capital.com; CMC Markets; Eightcap; FBS; FP Markets; FxPro; HFM; IC Markets; IG; OANDA; Octa; Pepperstone; Saxo; Tickmill; XM; XTB
+Australia,16,ACY Securities; AvaTrade; Capital.com; CMC Markets; EBC Financial Group; Eightcap; FOREX.com; FP Markets; IC Markets; IG; OANDA; Pepperstone; PU Prime; ThinkMarkets; TMGM; Vantage
+Canada,3,CMC Markets; FOREX.com; OANDA
+Singapore,4,CMC Markets; IG; OANDA; Saxo
+Malaysia,0,
+Indonesia,0,
+Thailand,0,
+Vietnam,0,
+Philippines,0,
+India,0,
+Japan,5,AvaTrade; IG; OANDA; Saxo; ThinkMarkets
+"Hong Kong, China",1,Saxo
+China (mainland),0,
+Taiwan,0,
+UAE,7,AvaTrade; Capital.com; HFM; IG; Pepperstone; XM; XTB
+South Africa,13,AvaTrade; EBC Financial Group; Exness; FP Markets; FxPro; FXTM; HFM; Octa; PU Prime; ThinkMarkets; Tickmill; Vantage; XM
+Kenya,8,AvaTrade; Capital.com; Exness; FXTM; HFM; Pepperstone; TMGM; XM
+Nigeria,0,
+South Korea,0,
+Turkey,0,
+Mongolia,0,
+Brazil,0,

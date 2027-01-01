@@ -1,0 +1,2075 @@
+{
+ "brokers": [
+  {
+   "slug": "acy",
+   "name": "ACY Securities",
+   "hq": "Sydney, Australia",
+   "entities": [
+    {
+     "name": "ACY Securities Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 403863"
+    },
+    {
+     "name": "ACY Capital LLC",
+     "regulator": "SVG",
+     "licence": "2610 LLC 2022"
+    }
+   ],
+   "globalEntity": 1,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 50,
+   "licencesChecked": "2027-01-01",
+   "sources": [
+    "https://www.fxempire.com/brokers/acy-securities"
+   ]
+  },
+  {
+   "slug": "admirals",
+   "name": "Admirals",
+   "founded": 2001,
+   "hq": "Tallinn, Estonia",
+   "entities": [
+    {
+     "name": "Admirals Europe Ltd",
+     "regulator": "CySEC",
+     "licence": "201/13",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Admirals SC Ltd",
+     "regulator": "FSA_SC",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 1,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 25,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://admiralmarkets.com/about-us/regulation",
+    "https://www.financemagnates.com/forex/admirals-applies-to-cancel-uk-license-in-global-retrenchment/",
+    "https://www.financemagnates.com/forex/regulation/eight-uk-cfd-brokers-filed-to-give-up-fca-licenses-in-2026-half-are-leaving-retail/"
+   ]
+  },
+  {
+   "slug": "avatrade",
+   "name": "AvaTrade",
+   "founded": 2006,
+   "hq": "Dublin, Ireland",
+   "entities": [
+    {
+     "name": "AVA Trade EU Ltd",
+     "regulator": "CBI",
+     "licence": "C53877",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Ava Capital Markets Australia Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 406684",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Ava Trade Japan K.K.",
+     "regulator": "JFSA",
+     "licence": "1662"
+    },
+    {
+     "name": "Ava Capital Markets (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 45984"
+    },
+    {
+     "name": "Ava Trade Middle East Ltd",
+     "regulator": "FSRA",
+     "licence": "190018"
+    },
+    {
+     "name": "Ava Trade Markets Ltd",
+     "regulator": "FSC_BVI",
+     "licence": "SIBA/L/13/1049",
+     "nbp": "policy"
+    },
+    {
+     "name": "Ava Trade Kenya Ltd",
+     "regulator": "CMA_KE",
+     "licence": "262"
+    }
+   ],
+   "globalEntity": 5,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.avatrade.com/about-avatrade/regulation"
+   ]
+  },
+  {
+   "slug": "capital-com",
+   "name": "Capital.com",
+   "founded": 2016,
+   "entities": [
+    {
+     "name": "Capital Com (UK) Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 793714"
+    },
+    {
+     "name": "Capital Com SV Investments Ltd",
+     "regulator": "CySEC",
+     "licence": "319/17"
+    },
+    {
+     "name": "Capital Com Australia Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 513393"
+    },
+    {
+     "name": "Capital Com Mena Securities Trading LLC",
+     "regulator": "CMA_AE",
+     "licence": "20200000176"
+    },
+    {
+     "name": "CC Kenya Securities Ltd",
+     "regulator": "CMA_KE",
+     "licence": "244"
+    },
+    {
+     "name": "Capital Com Online Investments Ltd",
+     "regulator": "SCB",
+     "licence": "SIA-F245"
+    }
+   ],
+   "globalEntity": 5,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 10,
+   "licencesChecked": "2027-01-01",
+   "sources": [
+    "https://help.capital.com/hc/en-us/articles/360016569340-Who-is-your-regulator",
+    "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/global-fintech-group-capital.com-receives-cma-licence-in-kenya-1127076"
+   ]
+  },
+  {
+   "slug": "cmc-markets",
+   "name": "CMC Markets",
+   "founded": 1989,
+   "hq": "London, UK",
+   "listed": "LSE: CMCX",
+   "entities": [
+    {
+     "name": "CMC Markets UK plc",
+     "regulator": "FCA",
+     "licence": "FRN 173730",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "CMC Markets Germany GmbH",
+     "regulator": "BaFin",
+     "licence": "154814",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "CMC Markets Asia Pacific Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 238054",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "CMC Markets Singapore Pte Ltd",
+     "regulator": "MAS"
+    },
+    {
+     "name": "CMC Markets Canada Inc",
+     "regulator": "CIRO"
+    },
+    {
+     "name": "CMC Markets Bermuda Ltd",
+     "regulator": "BMA"
+    }
+   ],
+   "globalEntity": 5,
+   "platforms": [
+    "MT4",
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.cmcmarkets.com/en-gb/legal-documents",
+    "https://www.cmcmarkets.com/en-de/imprint",
+    "https://www.cmcmarkets.com/en-au/regulations",
+    "https://cmcmarkets.com/en/regulations"
+   ]
+  },
+  {
+   "slug": "ebc",
+   "name": "EBC Financial Group",
+   "founded": 2020,
+   "hq": "London, UK",
+   "entities": [
+    {
+     "name": "EBC Financial Group (UK) Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 927552",
+     "retail": false
+    },
+    {
+     "name": "EBC Financial Group (Australia) Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "500991",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "EBC Financial Group (Cayman) Ltd",
+     "regulator": "CIMA",
+     "licence": "2038223",
+     "nbp": "policy"
+    },
+    {
+     "name": "EBC Financial (MU) Ltd",
+     "regulator": "FSC_MU",
+     "licence": "GB24203273"
+    },
+    {
+     "name": "EBC Financial Group (SVG) LLC",
+     "regulator": "SVG",
+     "licence": "353 LLC 2020"
+    },
+    {
+     "name": "EBC Financial Group (Comoros) Ltd",
+     "regulator": "OFA_KM",
+     "licence": "L 15637/EFGC"
+    },
+    {
+     "name": "EBC Financial Group SA (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 51541"
+    }
+   ],
+   "globalEntity": 2,
+   "platforms": [
+    "MT4",
+    "MT5"
+   ],
+   "sources": [
+    "https://investinglive.com/brokers/ebc-financial-group/review/",
+    "https://www.myfxbook.com/press-release/ebc-financial-group-cayman-limited/22349",
+    "https://fxnewsgroup.com/forex-news/retail-forex/ebc-financial-adds-south-africa-fsca-license/"
+   ]
+  },
+  {
+   "slug": "eightcap",
+   "name": "Eightcap",
+   "founded": 2009,
+   "hq": "Melbourne, Australia",
+   "entities": [
+    {
+     "name": "Eightcap Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 391441",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Eightcap Group Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 921296",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Eightcap EU Ltd",
+     "regulator": "CySEC",
+     "licence": "246/14",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Eightcap Global Ltd",
+     "regulator": "SCB",
+     "licence": "SIA-F220",
+     "nbp": "policy"
+    },
+    {
+     "name": "Eightcap International Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD100"
+    },
+    {
+     "name": "Eightcap International Trading",
+     "regulator": "FSC_MU",
+     "licence": "GB25204603"
+    }
+   ],
+   "globalEntity": 3,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.eightcap.com/en-au/traders/about-us",
+    "https://www.eightcap.com/en/legal-documents/"
+   ]
+  },
+  {
+   "slug": "exness",
+   "name": "Exness",
+   "founded": 2008,
+   "hq": "Limassol, Cyprus",
+   "entities": [
+    {
+     "name": "Exness (Cy) Ltd",
+     "regulator": "CySEC",
+     "licence": "178/12",
+     "retail": false
+    },
+    {
+     "name": "Exness (UK) Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 730729",
+     "retail": false
+    },
+    {
+     "name": "Exness ZA (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 51024"
+    },
+    {
+     "name": "Exness (KE) Ltd",
+     "regulator": "CMA_KE",
+     "licence": "162"
+    },
+    {
+     "name": "Exness (SC) Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD025",
+     "nbp": "policy"
+    },
+    {
+     "name": "Exness (VG) Ltd",
+     "regulator": "FSC_BVI",
+     "licence": "SIBA/L/20/1133",
+     "nbp": "policy"
+    },
+    {
+     "name": "Exness (MU) Ltd",
+     "regulator": "FSC_MU",
+     "licence": "GB20025294",
+     "retail": false
+    },
+    {
+     "name": "Exness (BZ) Ltd",
+     "regulator": "FSC_BZ",
+     "licence": "9110312"
+    }
+   ],
+   "globalEntity": 4,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 10,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.exness.com/en/regulation/"
+   ]
+  },
+  {
+   "slug": "fbs",
+   "name": "FBS",
+   "founded": 2009,
+   "hq": "Limassol, Cyprus",
+   "entities": [
+    {
+     "name": "Tradestone Limited",
+     "regulator": "CySEC",
+     "licence": "331/17",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "FBS Markets Inc.",
+     "regulator": "FSC_BZ",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 1,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 5,
+   "licencesChecked": "2026-11-30",
+   "sources": [
+    "https://www.compareforexbrokers.com/reviews/fbs/",
+    "https://brokerchooser.com/broker-reviews/fbs-review/fbs-regulation",
+    "https://www.fastbull.com/brokersview/brokers/fbs"
+   ]
+  },
+  {
+   "slug": "forex-com",
+   "name": "FOREX.com",
+   "founded": 2001,
+   "hq": "New Jersey, US",
+   "listed": "NASDAQ: SNEX (StoneX)",
+   "entities": [
+    {
+     "name": "GAIN Capital Group LLC",
+     "regulator": "CFTC"
+    },
+    {
+     "name": "StoneX Financial Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 446717",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "StoneX Financial Pty Ltd",
+     "regulator": "ASIC",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "GAIN Capital - FOREX.com Canada",
+     "regulator": "CIRO"
+    },
+    {
+     "name": "GAIN Global Markets Inc.",
+     "regulator": "CIMA",
+     "licence": "25033"
+    }
+   ],
+   "globalEntity": 4,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://forex.com/en/about-us/regulation",
+    "https://www.forex.com/en-uk/about-us/regulation/"
+   ]
+  },
+  {
+   "slug": "fp-markets",
+   "name": "FP Markets",
+   "founded": 2005,
+   "hq": "Sydney, Australia",
+   "entities": [
+    {
+     "name": "First Prudential Markets Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 286354",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "First Prudential Markets Ltd",
+     "regulator": "CySEC",
+     "licence": "371/18",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "FP Markets (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 50926"
+    },
+    {
+     "name": "First Prudential Markets Ltd (Seychelles)",
+     "regulator": "FSA_SC",
+     "licence": "SD130",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 3,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "cTrader",
+    "TradingView"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.fpmarkets.com/legal-documentation/",
+    "https://www.fpmarkets.eu/"
+   ]
+  },
+  {
+   "slug": "fxpro",
+   "name": "FxPro",
+   "founded": 2006,
+   "hq": "London, UK",
+   "entities": [
+    {
+     "name": "FxPro UK Limited",
+     "regulator": "FCA",
+     "licence": "FRN 509956",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "FxPro Financial Services Ltd",
+     "regulator": "CySEC",
+     "licence": "078/07",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "FxPro Financial Services Ltd (South Africa)",
+     "regulator": "FSCA",
+     "licence": "FSP 45052"
+    },
+    {
+     "name": "FxPro Global Markets Ltd",
+     "regulator": "SCB",
+     "licence": "SIA-F184",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 3,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "cTrader",
+    "Own"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-11-30",
+   "sources": [
+    "https://www.fxempire.com/brokers/fxpro/review",
+    "https://brokerchooser.com/broker-reviews/fxpro-review/fxpro-regulation",
+    "https://www.fastbull.com/brokersview/brokers/fxpro"
+   ]
+  },
+  {
+   "slug": "fxtm",
+   "name": "FXTM",
+   "founded": 2011,
+   "hq": "Limassol, Cyprus",
+   "entities": [
+    {
+     "name": "Exinity Capital East Africa Ltd",
+     "regulator": "CMA_KE",
+     "licence": "135"
+    },
+    {
+     "name": "Exinity Ltd",
+     "regulator": "FSC_MU",
+     "licence": "C113012295",
+     "nbp": "policy"
+    },
+    {
+     "name": "Exinity Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 50320"
+    }
+   ],
+   "globalEntity": 1,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 200,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.fxtm.com/en/",
+    "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10821-777911"
+   ]
+  },
+  {
+   "slug": "hfm",
+   "name": "HFM",
+   "founded": 2010,
+   "hq": "Limassol, Cyprus",
+   "entities": [
+    {
+     "name": "HF Markets (UK) Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 801701",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "HF Markets (Europe) Ltd",
+     "regulator": "CySEC",
+     "licence": "183/12",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "HF Markets SA (PTY) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 46632"
+    },
+    {
+     "name": "HF Markets (DIFC) Ltd",
+     "regulator": "DFSA",
+     "licence": "F004885"
+    },
+    {
+     "name": "HF Markets (Seychelles) Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD015",
+     "nbp": "policy"
+    },
+    {
+     "name": "HF Markets (SV) Ltd",
+     "regulator": "SVG",
+     "licence": "22747 IBC 2015"
+    },
+    {
+     "name": "HFM Investments Ltd",
+     "regulator": "CMA_KE",
+     "licence": "155"
+    }
+   ],
+   "globalEntity": 4,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.grouphf.com/en/about/regulatory-environment",
+    "https://dfsa.ae/public-register/firms/hf-markets-difc-limited"
+   ]
+  },
+  {
+   "slug": "ic-markets",
+   "name": "IC Markets",
+   "founded": 2007,
+   "hq": "Sydney, Australia",
+   "entities": [
+    {
+     "name": "International Capital Markets Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 335692",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "IC Markets (EU) Ltd",
+     "regulator": "CySEC",
+     "licence": "362/18",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Raw Trading Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD018",
+     "nbp": "policy"
+    },
+    {
+     "name": "IC Markets Ltd",
+     "regulator": "SCB",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 2,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "cTrader",
+    "TradingView"
+   ],
+   "minDepositUsd": 200,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.ic.com/en/company/regulation",
+    "https://www.icmarkets.eu/en/company/regulation"
+   ]
+  },
+  {
+   "slug": "ig",
+   "name": "IG",
+   "founded": 1974,
+   "hq": "London, UK",
+   "listed": "LSE: IGG",
+   "entities": [
+    {
+     "name": "IG Markets Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 195355",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "IG Europe GmbH",
+     "regulator": "BaFin",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "IG Markets Ltd (Australia)",
+     "regulator": "ASIC",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "IG Asia Pte Ltd",
+     "regulator": "MAS"
+    },
+    {
+     "name": "IG Securities Ltd",
+     "regulator": "JFSA"
+    },
+    {
+     "name": "IG Bank S.A.",
+     "regulator": "FINMA"
+    },
+    {
+     "name": "IG Limited (Dubai)",
+     "regulator": "DFSA"
+    },
+    {
+     "name": "IG International Ltd",
+     "regulator": "BMA",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 7,
+   "platforms": [
+    "MT4",
+    "TradingView",
+    "Own"
+   ],
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.ig.com/uk/about-us/international-offering",
+    "https://www.ig.com/za/about-us/international-offering",
+    "https://www.fca.org.uk/consumers/fca-firm-checker/firm-10821-195355"
+   ]
+  },
+  {
+   "slug": "oanda",
+   "name": "OANDA",
+   "founded": 1996,
+   "hq": "New York, US",
+   "entities": [
+    {
+     "name": "OANDA Corporation",
+     "regulator": "CFTC",
+     "licence": "NFA 0325821"
+    },
+    {
+     "name": "OANDA Europe Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 542574",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "OANDA Australia Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 412981",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "OANDA Asia Pacific Pte Ltd",
+     "regulator": "MAS"
+    },
+    {
+     "name": "OANDA (Canada) Corporation ULC",
+     "regulator": "CIRO"
+    },
+    {
+     "name": "OANDA Japan Co., Ltd.",
+     "regulator": "JFSA",
+     "licence": "関東財務局長（金商）第2137号"
+    },
+    {
+     "name": "OANDA Global Markets Ltd",
+     "regulator": "FSC_BVI",
+     "licence": "SIBA/L/20/1130",
+     "nbp": "policy"
+    },
+    {
+     "name": "OANDA TMS Brokers S.A.",
+     "regulator": "KNF",
+     "licence": "KPWiG-4021-54-1/2004",
+     "nbp": "regulatory"
+    }
+   ],
+   "globalEntity": 6,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.oanda.com/group/",
+    "https://www.oanda.com/eu-en/legal",
+    "https://www.oanda.com/us-en/legal/regulatory-public-disclosures"
+   ]
+  },
+  {
+   "slug": "octa",
+   "name": "Octa",
+   "founded": 2011,
+   "hq": "Limassol, Cyprus",
+   "entities": [
+    {
+     "name": "Octa Markets Cyprus Ltd",
+     "regulator": "CySEC",
+     "licence": "372/18",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Orinoco Capital (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 51913"
+    },
+    {
+     "name": "Octa Markets Ltd",
+     "regulator": "MISA",
+     "licence": "T2023320",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 2,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 25,
+   "licencesChecked": "2026-11-30",
+   "sources": [
+    "https://www.fxempire.com/brokers/octa",
+    "https://www.financemagnates.com/thought-leadership/octa-breaks-down-its-legal-structure/",
+    "https://www.metatrader5.com/en/find-broker/octa"
+   ]
+  },
+  {
+   "slug": "pepperstone",
+   "name": "Pepperstone",
+   "founded": 2010,
+   "hq": "Melbourne, Australia",
+   "entities": [
+    {
+     "name": "Pepperstone Group Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 414530",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Pepperstone Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 684312",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Pepperstone EU Ltd",
+     "regulator": "CySEC",
+     "licence": "388/20",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Pepperstone GmbH",
+     "regulator": "BaFin",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Pepperstone Financial Services (DIFC) Ltd",
+     "regulator": "DFSA",
+     "licence": "F004356"
+    },
+    {
+     "name": "Pepperstone Markets Kenya",
+     "regulator": "CMA_KE"
+    },
+    {
+     "name": "Pepperstone Markets Ltd",
+     "regulator": "SCB",
+     "licence": "SIA-F217",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 6,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "cTrader",
+    "TradingView"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://pepperstone.com/en/support/is-pepperstone-licensed-and-regulated/",
+    "https://pepperstone.com/en-eu/support/is-pepperstone-licensed-and-regulated",
+    "https://dfsa.ae/public-register/firms/pepperstone-financial-services-difc-limited"
+   ]
+  },
+  {
+   "slug": "pu-prime",
+   "name": "PU Prime",
+   "entities": [
+    {
+     "name": "PU Prime Trading Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 410681"
+    },
+    {
+     "name": "PU Prime",
+     "regulator": "FSCA",
+     "licence": "FSP 52218"
+    },
+    {
+     "name": "PU Prime",
+     "regulator": "FSC_MU",
+     "licence": "GB23202672"
+    },
+    {
+     "name": "PU Prime Limited",
+     "regulator": "FSA_SC",
+     "licence": "SD050"
+    }
+   ],
+   "globalEntity": 3,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 20,
+   "licencesChecked": "2027-01-01",
+   "sources": [
+    "https://www.compareforexbrokers.com/reviews/pu-prime/"
+   ]
+  },
+  {
+   "slug": "saxo",
+   "name": "Saxo",
+   "founded": 1992,
+   "hq": "Copenhagen, Denmark",
+   "entities": [
+    {
+     "name": "Saxo Bank A/S",
+     "regulator": "DFSA_DK",
+     "licence": "1149",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Saxo Capital Markets UK Ltd",
+     "regulator": "FCA",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Saxo Capital Markets Pte Ltd",
+     "regulator": "MAS"
+    },
+    {
+     "name": "Saxo Capital Markets HK Ltd",
+     "regulator": "SFC",
+     "licence": "CE AVD061"
+    },
+    {
+     "name": "Saxo Bank (Schweiz) AG",
+     "regulator": "FINMA"
+    },
+    {
+     "name": "Saxo Bank Securities Ltd",
+     "regulator": "JFSA"
+    }
+   ],
+   "globalEntity": -1,
+   "platforms": [
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.home.saxo/en/legal/saxo-bank-licenses/saxo-bank-license-details",
+    "https://www.home.saxo/en-hk/about-us/enhanced-disclosure"
+   ]
+  },
+  {
+   "slug": "thinkmarkets",
+   "name": "ThinkMarkets",
+   "founded": 2010,
+   "hq": "London, UK",
+   "entities": [
+    {
+     "name": "TF Global Markets (UK) Ltd",
+     "regulator": "FCA",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "TF Global Markets (Aust) Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 424700",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "TF Global Markets (South Africa)",
+     "regulator": "FSCA"
+    },
+    {
+     "name": "ThinkMarkets Japan",
+     "regulator": "JFSA"
+    },
+    {
+     "name": "TF Global Markets Int Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD060",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 4,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.thinkmarkets.com/en/legal-documentation/",
+    "https://www.thinkmarkets.com/eu/client-update/",
+    "https://www.thinkmarkets.com/au/support/FAQs/regulations-faqs/"
+   ]
+  },
+  {
+   "slug": "tickmill",
+   "name": "Tickmill",
+   "founded": 2014,
+   "hq": "London, UK",
+   "entities": [
+    {
+     "name": "Tickmill UK Ltd",
+     "regulator": "FCA",
+     "licence": "FRN 717270",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Tickmill Europe Ltd",
+     "regulator": "CySEC",
+     "licence": "278/15",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Tickmill South Africa (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 49464"
+    },
+    {
+     "name": "Tickmill Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD008",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 3,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.tickmill.com/about/licences-and-regulation",
+    "https://dfsa.ae/public-register/firms/tickmill-uk-ltd"
+   ]
+  },
+  {
+   "slug": "tmgm",
+   "name": "TMGM",
+   "founded": 2013,
+   "hq": "Sydney, Australia",
+   "entities": [
+    {
+     "name": "Trademax Australia Limited",
+     "regulator": "ASIC",
+     "licence": "AFSL 436416",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Trademax Global Limited",
+     "regulator": "VFSC",
+     "licence": "40356",
+     "nbp": "policy"
+    },
+    {
+     "name": "TMGM (Kenya)",
+     "regulator": "CMA_KE",
+     "licence": "219"
+    },
+    {
+     "name": "TMGM (Mauritius)",
+     "regulator": "FSC_MU",
+     "licence": "GB22201012"
+    }
+   ],
+   "globalEntity": 1,
+   "platforms": [
+    "MT4",
+    "MT5"
+   ],
+   "minDepositUsd": 100,
+   "licencesChecked": "2026-11-30",
+   "sources": [
+    "https://tmgm.com/about-us",
+    "https://www.dailyforex.com/forex-brokers/tmgm-review",
+    "https://www.fxempire.com/brokers/tmgm"
+   ]
+  },
+  {
+   "slug": "vantage",
+   "name": "Vantage",
+   "founded": 2009,
+   "hq": "Sydney, Australia",
+   "entities": [
+    {
+     "name": "Vantage Global Prime Pty Ltd",
+     "regulator": "ASIC",
+     "licence": "AFSL 428901",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Vantage Global Prime LLP",
+     "regulator": "FCA",
+     "licence": "OC376560",
+     "retail": false
+    },
+    {
+     "name": "Vantage Markets (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "51268"
+    },
+    {
+     "name": "Vantage International Group Ltd",
+     "regulator": "CIMA",
+     "licence": "SIBL 1383491",
+     "nbp": "policy"
+    },
+    {
+     "name": "Vantage Global Ltd",
+     "regulator": "VFSC",
+     "licence": "700271",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 4,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "TradingView",
+    "Own"
+   ],
+   "minDepositUsd": 50,
+   "sources": [
+    "https://global.vantagehelpcenter.com/hc/en-us/articles/10945752737935-Who-regulates-Vantage"
+   ]
+  },
+  {
+   "slug": "xm",
+   "name": "XM",
+   "founded": 2009,
+   "hq": "Limassol, Cyprus",
+   "entities": [
+    {
+     "name": "Trading Point of Financial Instruments Ltd",
+     "regulator": "CySEC",
+     "licence": "120/10",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "Trading Point MENA Ltd",
+     "regulator": "DFSA",
+     "licence": "F003484"
+    },
+    {
+     "name": "XM Global Ltd",
+     "regulator": "FSC_BZ",
+     "licence": "8557558",
+     "nbp": "policy"
+    },
+    {
+     "name": "XM ZA (Pty) Ltd",
+     "regulator": "FSCA",
+     "licence": "FSP 49976"
+    },
+    {
+     "name": "TPXMGLOBAL Kenya Ltd",
+     "regulator": "CMA_KE",
+     "licence": "233"
+    },
+    {
+     "name": "XM International MU Ltd",
+     "regulator": "FSC_MU",
+     "licence": "GB23202700"
+    },
+    {
+     "name": "XM (SC) Ltd",
+     "regulator": "FSA_SC",
+     "licence": "SD190"
+    },
+    {
+     "name": "XM (BVI) Ltd",
+     "regulator": "FSC_BVI",
+     "licence": "SIBA/L/25/1182"
+    }
+   ],
+   "globalEntity": 2,
+   "platforms": [
+    "MT4",
+    "MT5",
+    "Own"
+   ],
+   "minDepositUsd": 5,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.xm.com/landing/regulation/en",
+    "https://www.xm.com/regulation"
+   ]
+  },
+  {
+   "slug": "xtb",
+   "name": "XTB",
+   "founded": 2002,
+   "hq": "Warsaw, Poland",
+   "listed": "WSE: XTB",
+   "entities": [
+    {
+     "name": "XTB S.A.",
+     "regulator": "KNF",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "XTB Ltd (UK)",
+     "regulator": "FCA",
+     "licence": "FRN 522157",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "XTB Ltd (Cyprus)",
+     "regulator": "CySEC",
+     "licence": "169/12",
+     "nbp": "regulatory"
+    },
+    {
+     "name": "XTB MENA Ltd",
+     "regulator": "DFSA",
+     "licence": "F006316"
+    },
+    {
+     "name": "XTB International Ltd",
+     "regulator": "FSC_BZ",
+     "licence": "6442514",
+     "nbp": "policy"
+    }
+   ],
+   "globalEntity": 4,
+   "platforms": [
+    "Own"
+   ],
+   "minDepositUsd": 0,
+   "licencesChecked": "2026-12-22",
+   "sources": [
+    "https://www.xtb.com/en/help-center/trading-account-1-1/how-is-XTB-group-regulated",
+    "https://esg.xtb.com/en/governance/",
+    "https://dfsa.ae/public-register/firms/xtb-mena-limited"
+   ]
+  }
+ ],
+ "money": {
+  "ig": {
+   "source": "https://www.dailyforex.com/forex-brokers/ig-review"
+  },
+  "pepperstone": {
+   "source": "https://dailyforex.com/forex-brokers/pepperstone-review"
+  },
+  "ic-markets": {
+   "source": "https://www.dailyforex.com/forex-brokers/ic-markets-review"
+  },
+  "oanda": {
+   "source": "https://www.dailyforex.com/forex-brokers/oanda-review"
+  },
+  "forex-com": {
+   "source": "https://www.dailyforex.com/forex-brokers/forex-review"
+  },
+  "exness": {
+   "source": "https://www.dailyforex.com/forex-brokers/exness-review"
+  },
+  "xm": {
+   "source": "https://www.dailyforex.com/forex-brokers/xm-review"
+  },
+  "tickmill": {
+   "source": "https://www.dailyforex.com/forex-brokers/tickmill-review"
+  },
+  "fp-markets": {
+   "source": "https://www.dailyforex.com/forex-brokers/fp-markets-review"
+  },
+  "avatrade": {
+   "source": "https://www.dailyforex.com/forex-brokers/avatrade-review"
+  },
+  "vantage": {
+   "source": "https://global.vantagehelpcenter.com/hc/en-us/articles/10573967832847"
+  },
+  "ebc": {
+   "source": "https://www.dailyforex.com/forex-brokers/ebc-review"
+  },
+  "cmc-markets": {
+   "source": "https://www.dailyforex.com/forex-brokers/cmc-markets-review"
+  },
+  "saxo": {
+   "source": "https://www.dailyforex.com/forex-brokers/saxo-bank-review"
+  },
+  "xtb": {
+   "source": "https://www.dailyforex.com/forex-brokers/xtb-review"
+  },
+  "admirals": {
+   "source": "https://www.dailyforex.com/forex-brokers/admirals-review"
+  },
+  "hfm": {
+   "source": "https://www.dailyforex.com/forex-brokers/hotforex-review"
+  },
+  "fxtm": {
+   "source": "https://www.dailyforex.com/forex-brokers/fxtm-review"
+  },
+  "eightcap": {
+   "source": "https://www.dailyforex.com/forex-brokers/eightcap-review"
+  },
+  "thinkmarkets": {
+   "source": "https://www.dailyforex.com/forex-brokers/thinkforex-review"
+  },
+  "octa": {
+   "source": "https://www.fxstreet.com/brokers/reviews/octa"
+  },
+  "fbs": {
+   "source": "https://www.investing.com/brokers/fbs"
+  },
+  "fxpro": {
+   "source": "https://brokerchooser.com/invest-long-term/costs/inactivity-fee-fxpro"
+  },
+  "tmgm": {
+   "source": "https://www.tmgm.com/en-au/deposit-and-withdrawal"
+  }
+ },
+ "gold": {
+  "exness": {
+   "swap": {
+    "long": -237.05,
+    "short": 0,
+    "name": "IBfxw",
+    "url": "https://www.ibfxw.com/en/spreads/exness/",
+    "asOf": "2026-12-23"
+   },
+   "stopOut": {
+    "pct": 0,
+    "url": "https://www.exness.com/standard-accounts/"
+   },
+   "free": {
+    "url": "https://get.exness.help/hc/en-us/articles/4402341895570-Swap-free-status"
+   },
+   "news": {
+    "cap": "1:200 – 1:1000",
+    "url": "https://get.exness.help/hc/en-us/articles/17854173039388-Commodities"
+   }
+  },
+  "xm": {
+   "swap": {
+    "long": -74.84,
+    "short": 17.79,
+    "name": "IBfxw",
+    "url": "https://www.ibfxw.com/en/spreads/xm/",
+    "asOf": "2026-12-24"
+   },
+   "stopOut": {
+    "pct": 20,
+    "url": "https://www.xm.com/assets/pdf/new/terms/XMGlobal-Client-Agreement-Terms-and-Conditions-of-Business.pdf"
+   },
+   "news": {
+    "same": true,
+    "url": "https://www.xm.com/stable-leverage"
+   }
+  },
+  "ic-markets": {
+   "swap": {
+    "long": -52.32,
+    "short": 35.59,
+    "name": "IBfxw",
+    "url": "https://www.ibfxw.com/en/spreads/ic-markets/",
+    "asOf": "2026-12-23"
+   },
+   "stopOut": {
+    "pct": 50,
+    "url": "https://cdn.icmarkets.com/uploads/Commodity-Specification-Sheet.pdf"
+   },
+   "free": {
+    "days": 5,
+    "fee": 56,
+    "tripleUses3": true,
+    "url": "https://www.ic.com/en/trading-accounts/swap-free-account"
+   }
+  },
+  "pepperstone": {
+   "swap": {
+    "long": -78.56,
+    "short": 25.69,
+    "name": "IBfxw",
+    "url": "https://www.ibfxw.com/en/spreads/pepperstone/",
+    "asOf": "2026-11-20"
+   },
+   "stopOut": {
+    "pct": 50,
+    "url": "https://pepperstone.com/en/help-and-support/new-to-trading/when-does-a-margin-call-and-stop-out-occur/"
+   }
+  },
+  "vantage": {
+   "swap": {
+    "long": -77,
+    "short": 36,
+    "name": "FXEmpire",
+    "url": "https://www.fxempire.com/brokers/best/gold",
+    "asOf": "2026-10-13"
+   },
+   "stopOut": {
+    "pct": 20,
+    "url": "https://global.vantagehelpcenter.com/hc/en-us/articles/10954321892367-What-is-the-margin-call-level-and-how-is-it-calculated"
+   }
+  },
+  "tickmill": {
+   "swap": {
+    "long": -51.77,
+    "short": 36.21,
+    "asOf": "2026-12-24",
+    "name": "Myfxbook",
+    "url": "https://www.myfxbook.com/forex-broker-swaps/tickmill/928"
+   },
+   "stopOut": {
+    "pct": 30,
+    "url": "https://www.tickmill.com/about/faq/what-are-your-margin-callstop-out-levels"
+   },
+   "free": {
+    "days": 40,
+    "url": "https://www.tickmill.com/trading/islamic-account"
+   }
+  },
+  "fp-markets": {
+   "swap": {
+    "long": -62.89,
+    "short": 37.52,
+    "asOf": "2026-11-18",
+    "name": "TopFXBrokersReview",
+    "url": "https://www.topfxbrokersreview.com/forex-brokers-by-category/gold-trading-brokers"
+   }
+  },
+  "thinkmarkets": {},
+  "eightcap": {},
+  "xtb": {
+   "stopOut": {
+    "pct": 30,
+    "url": "https://xtb.com/int/education/margin-call-definition"
+   }
+  },
+  "avatrade": {},
+  "ig": {},
+  "oanda": {},
+  "hfm": {
+   "swap": {
+    "long": -71,
+    "short": 0,
+    "asOf": "2026-07-03",
+    "name": "Copi-Tools",
+    "url": "https://copi-tools.com/blog/xauusd-swap-calculator/"
+   },
+   "free": {
+    "days": 45,
+    "all": true,
+    "url": "https://www.hfm.com/int/en/trading-instruments/single-product?symbol=XAUUSD"
+   },
+   "minStop": {
+    "usd": 0,
+    "url": "https://www.hfm.com/int/en/trading-instruments/single-product?symbol=XAUUSD"
+   }
+  },
+  "fxtm": {
+   "swap": {
+    "long": -22.47,
+    "short": 7.78,
+    "name": "IBfxw",
+    "url": "https://www.ibfxw.com/en/spreads/fxtm/",
+    "asOf": "2026-12-24"
+   }
+  },
+  "ebc": {
+   "swap": {
+    "long": -57,
+    "short": 30,
+    "asOf": "2026-11-25",
+    "name": "",
+    "url": ""
+   },
+   "news": {
+    "cap": "1:100",
+    "url": "https://www.ebc.com/forex/important-notice-notice-on-leverage-adjustments-during-pmt"
+   },
+   "minStop": {
+    "usd": 0.5,
+    "url": "https://www.ebc.com/forex/best-day-trading-platform"
+   },
+   "stopOut": {
+    "pct": 30,
+    "url": "https://www.ebc.com/forex/how-to-trade-gold-online"
+   }
+  }
+ },
+ "countries": [
+  {
+   "code": "us",
+   "slug": "united-states",
+   "en": "United States",
+   "zh": "美国",
+   "regulator": "CFTC / NFA",
+   "regulatorUrl": "https://www.nfa.futures.org/BasicNet/",
+   "ruleEn": "US residents cannot trade CFDs. Spot forex and metals are only available from firms registered with the CFTC and NFA, and most international brokers do not accept US clients. Gold futures (COMEX GC and the micro MGC) and gold ETFs are the other routes.",
+   "ruleZh": "美国居民不能交易差价合约。现货外汇和贵金属只能在 CFTC/NFA 注册的公司做，大多数国际券商不接受美国客户。另外两条路是 COMEX 黄金期货（GC 和微型 MGC）和黄金 ETF。",
+   "locales": []
+  },
+  {
+   "code": "uk",
+   "slug": "united-kingdom",
+   "en": "United Kingdom",
+   "zh": "英国",
+   "regulator": "FCA",
+   "regulatorUrl": "https://register.fca.org.uk/",
+   "ruleEn": "Retail CFD trading is allowed with FCA-authorised firms. Leverage on gold is capped at 20:1 for retail clients, negative balance protection is required, and FSCS covers up to £85,000 if a firm fails.",
+   "ruleZh": "可以在 FCA 授权的公司做零售差价合约。零售客户黄金杠杆上限 20 倍，必须有负余额保护，公司倒闭时 FSCS 最多赔 8.5 万英镑。"
+  },
+  {
+   "code": "de",
+   "slug": "european-union",
+   "en": "EU / EEA",
+   "zh": "欧盟",
+   "regulator": "ESMA + national regulators",
+   "regulatorUrl": "https://www.esma.europa.eu/",
+   "ruleEn": "ESMA rules apply across the EU: gold leverage is capped at 20:1 for retail clients, negative balance protection is mandatory, and investor compensation schemes cover at least €20,000.",
+   "ruleZh": "欧盟统一执行 ESMA 规则：零售客户黄金杠杆上限 20 倍，强制负余额保护，投资者赔偿至少 2 万欧元。"
+  },
+  {
+   "code": "au",
+   "slug": "australia",
+   "en": "Australia",
+   "zh": "澳大利亚",
+   "regulator": "ASIC",
+   "regulatorUrl": "https://connectonline.asic.gov.au/",
+   "ruleEn": "ASIC’s CFD product intervention order caps gold leverage at 20:1 for retail clients and requires negative balance protection.",
+   "ruleZh": "ASIC 的差价合约干预令把零售客户黄金杠杆限制在 20 倍以内，并要求负余额保护。"
+  },
+  {
+   "code": "ca",
+   "slug": "canada",
+   "en": "Canada",
+   "zh": "加拿大",
+   "regulator": "CIRO",
+   "regulatorUrl": "https://www.ciro.ca/",
+   "ruleEn": "Leveraged forex and CFDs must go through a CIRO-member dealer; CIPF protects eligible accounts if a member fails.",
+   "ruleZh": "杠杆外汇和差价合约必须通过 CIRO 会员交易商；会员倒闭时 CIPF 保护合格账户。"
+  },
+  {
+   "code": "sg",
+   "slug": "singapore",
+   "en": "Singapore",
+   "zh": "新加坡",
+   "regulator": "MAS",
+   "regulatorUrl": "https://eservices.mas.gov.sg/fid",
+   "ruleEn": "CFDs are regulated products; use a firm holding a MAS capital markets services licence and check the MAS Investor Alert List for unlicensed names.",
+   "ruleZh": "差价合约受监管，要找持有 MAS 资本市场服务牌照的公司，并查一下 MAS 投资者警示名单。",
+   "locales": []
+  },
+  {
+   "code": "my",
+   "slug": "malaysia",
+   "en": "Malaysia",
+   "zh": "马来西亚",
+   "regulator": "Securities Commission Malaysia",
+   "regulatorUrl": "https://www.sc.com.my/investor-alert-list",
+   "ruleEn": "No foreign forex broker is licensed by the Securities Commission to offer margin forex to Malaysians; the SC keeps an Investor Alert List. Labuan-licensed entities are offshore and do not bring SC protection.",
+   "ruleZh": "马来西亚证监会没有给任何外国外汇券商发过面向本国居民的保证金外汇牌照，并维护投资者警示名单。纳闽（Labuan）牌照属于离岸，没有证监会的保护。",
+   "locales": [
+    "ms"
+   ]
+  },
+  {
+   "code": "id",
+   "slug": "indonesia",
+   "en": "Indonesia",
+   "zh": "印度尼西亚",
+   "regulator": "BAPPEBTI",
+   "regulatorUrl": "https://bappebti.go.id/pialang_berjangka",
+   "ruleEn": "Local futures brokers need a BAPPEBTI licence. Since 10 January 2025 forex derivatives are supervised by Bank Indonesia, while commodity futures such as gold stay with BAPPEBTI. International brokers serve Indonesia from offshore companies.",
+   "ruleZh": "本地期货经纪商要有 BAPPEBTI 牌照。2025 年 1 月 10 日起，外汇衍生品改由印尼央行监管，黄金等商品期货仍归 BAPPEBTI。国际券商用离岸公司服务印尼客户。",
+   "locales": [
+    "id"
+   ]
+  },
+  {
+   "code": "th",
+   "slug": "thailand",
+   "en": "Thailand",
+   "zh": "泰国",
+   "regulator": "SEC Thailand",
+   "regulatorUrl": "https://market.sec.or.th/public/idisc/en/Viewmore/invalert-head",
+   "ruleEn": "The Thai SEC does not license offshore forex brokers and warns against them. Gold is traded locally through gold futures on TFEX and licensed gold traders.",
+   "ruleZh": "泰国证监会不给离岸外汇券商发牌，并公开警示。本地做黄金的正规渠道是 TFEX 黄金期货和持牌金商。",
+   "locales": [
+    "th"
+   ]
+  },
+  {
+   "code": "vn",
+   "slug": "vietnam",
+   "en": "Vietnam",
+   "zh": "越南",
+   "ruleEn": "There is no licence regime for retail forex or CFD brokers. Every international broker serves Vietnam from an offshore entity, so the protection you get is the offshore regulator’s.",
+   "ruleZh": "越南没有零售外汇/差价合约券商的牌照制度。国际券商都是用离岸公司服务越南客户，你拿到的保护就是那个离岸监管机构的。",
+   "locales": [
+    "vi"
+   ]
+  },
+  {
+   "code": "ph",
+   "slug": "philippines",
+   "en": "Philippines",
+   "zh": "菲律宾",
+   "regulator": "SEC Philippines",
+   "regulatorUrl": "https://www.sec.gov.ph/",
+   "ruleEn": "The Philippine SEC has repeatedly warned the public against unregistered online forex platforms; international brokers serve the Philippines from offshore entities.",
+   "ruleZh": "菲律宾证监会多次公开警示未注册的网上外汇平台；国际券商都用离岸公司服务菲律宾客户。"
+  },
+  {
+   "code": "in",
+   "slug": "india",
+   "en": "India",
+   "zh": "印度",
+   "regulator": "RBI / SEBI",
+   "regulatorUrl": "https://www.rbi.org.in/",
+   "ruleEn": "The Reserve Bank of India does not allow residents to trade forex on unauthorised overseas platforms and publishes an Alert List of such names. Exchange-traded gold (MCX futures, gold ETFs) is the legal route.",
+   "ruleZh": "印度储备银行不允许居民在未经授权的海外平台做外汇，并公布警示名单。合法渠道是交易所的黄金（MCX 期货、黄金 ETF）。"
+  },
+  {
+   "code": "jp",
+   "slug": "japan",
+   "en": "Japan",
+   "zh": "日本",
+   "regulator": "JFSA",
+   "regulatorUrl": "https://www.fsa.go.jp/en/regulated/licensed/index.html",
+   "ruleEn": "FX and CFD firms must be registered with the JFSA, which warns against unregistered overseas brokers. Retail FX leverage is capped at 25:1, with lower caps on commodity CFDs.",
+   "ruleZh": "外汇和差价合约公司必须在日本金融厅登记，金融厅会公开警示未登记的海外券商。零售外汇杠杆上限 25 倍，商品差价合约更低。",
+   "locales": [
+    "ja"
+   ]
+  },
+  {
+   "code": "hk",
+   "slug": "hong-kong",
+   "en": "Hong Kong, China",
+   "zh": "中国香港",
+   "regulator": "SFC",
+   "regulatorUrl": "https://apps.sfc.hk/publicregWeb/",
+   "ruleEn": "Leveraged forex needs an SFC Type 3 licence. Loco London gold is also traded through members of the Chinese Gold & Silver Exchange Society, which the SFC does not supervise.",
+   "ruleZh": "杠杆外汇需要 SFC 第 3 类牌照。伦敦金也可以通过金银业贸易场的会员交易，但那不受 SFC 监管。"
+  },
+  {
+   "code": "cn",
+   "slug": "china",
+   "en": "China (mainland)",
+   "zh": "中国大陆",
+   "regulator": "SAFE / CSRC",
+   "regulatorUrl": "https://www.safe.gov.cn/",
+   "ruleEn": "There is no licence for mainland residents to trade leveraged forex or gold CFDs with overseas brokers, so international brokers serve them from offshore companies without mainland protection. Personal foreign-currency purchases are also capped at USD 50,000 a year. Gold is traded onshore on the Shanghai Gold Exchange and the Shanghai Futures Exchange.",
+   "ruleZh": "中国大陆没有面向居民和境外券商做杠杆外汇、黄金差价合约的牌照，国际券商都是用离岸公司服务大陆客户，没有境内监管的保护。个人每年购汇额度是 5 万美元。境内做黄金的正规渠道是上海黄金交易所和上海期货交易所。",
+   "locales": [
+    "zh-CN"
+   ]
+  },
+  {
+   "code": "tw",
+   "slug": "taiwan",
+   "en": "Taiwan",
+   "zh": "台湾",
+   "regulator": "FSC",
+   "regulatorUrl": "https://www.fsc.gov.tw/",
+   "ruleEn": "Leveraged forex and gold CFDs are offered locally by futures firms approved as leverage transaction merchants under the Financial Supervisory Commission; overseas firms are not approved to solicit residents. Gold futures also trade on TAIFEX.",
+   "ruleZh": "杠杆外汇和黄金差价合约由金管会核准的杠杆交易商（多由期货商兼营）在本地提供；境外公司没有获准向当地居民招揽。黄金期货也可以在台湾期货交易所交易。",
+   "locales": [
+    "zh-TW"
+   ]
+  },
+  {
+   "code": "ae",
+   "slug": "uae",
+   "en": "UAE",
+   "zh": "阿联酋",
+   "regulator": "DFSA / FSRA / CMA",
+   "regulatorUrl": "https://www.dfsa.ae/public-register",
+   "ruleEn": "Three licences exist: DFSA in the DIFC, FSRA in ADGM, and the federal regulator onshore, now called the Capital Market Authority (formerly SCA).",
+   "ruleZh": "有三种牌照：DIFC 的 DFSA、ADGM 的 FSRA，以及境内的联邦监管机构，现名资本市场管理局（CMA，原 SCA）。"
+  },
+  {
+   "code": "za",
+   "slug": "south-africa",
+   "en": "South Africa",
+   "zh": "南非",
+   "regulator": "FSCA",
+   "regulatorUrl": "https://www.fsca.co.za/Fais/Search_FSP.htm",
+   "ruleEn": "CFD providers need an FSCA licence (including the over-the-counter derivatives provider licence). Many international brokers hold one for South African clients.",
+   "ruleZh": "差价合约提供商需要 FSCA 牌照（包括场外衍生品提供商牌照），不少国际券商为南非客户持有。"
+  },
+  {
+   "code": "ke",
+   "slug": "kenya",
+   "en": "Kenya",
+   "zh": "肯尼亚",
+   "regulator": "CMA Kenya",
+   "regulatorUrl": "https://www.cma.or.ke/licensees-market-players/",
+   "ruleEn": "The Capital Markets Authority licenses online forex brokers; a few international brokers have a Kenyan entity.",
+   "ruleZh": "肯尼亚资本市场管理局给网上外汇券商发牌，少数国际券商有肯尼亚公司。"
+  },
+  {
+   "code": "ng",
+   "slug": "nigeria",
+   "en": "Nigeria",
+   "zh": "尼日利亚",
+   "regulator": "SEC Nigeria",
+   "regulatorUrl": "https://sec.gov.ng/",
+   "ruleEn": "International brokers serve Nigeria from offshore entities; the SEC Nigeria warns against unregistered investment platforms.",
+   "ruleZh": "国际券商用离岸公司服务尼日利亚客户；尼日利亚证监会警示未注册的投资平台。"
+  },
+  {
+   "code": "kr",
+   "slug": "south-korea",
+   "en": "South Korea",
+   "zh": "韩国",
+   "regulator": "FSC / FSS",
+   "regulatorUrl": "https://www.fss.or.kr/eng/",
+   "ruleEn": "Retail FX margin trading is only offered by Korean securities and futures firms, with at least 10% margin (about 10:1). Overseas brokers are not licensed to solicit Korean residents. Gold is also traded on the KRX Gold Market.",
+   "ruleZh": "韩国散户的外汇保证金交易只能通过本国证券和期货公司，保证金至少 10%（约 10 倍杠杆）。海外券商没有获准向韩国居民招揽。黄金也可以在韩国交易所（KRX）黄金市场交易。",
+   "locales": [
+    "ko"
+   ]
+  },
+  {
+   "code": "tr",
+   "slug": "turkey",
+   "en": "Turkey",
+   "zh": "土耳其",
+   "regulator": "SPK (CMB)",
+   "regulatorUrl": "https://spk.gov.tr/",
+   "ruleEn": "Leveraged FX is limited to firms licensed by the Capital Markets Board (SPK). Since 2017 retail leverage is capped at 10:1 and new accounts need a large minimum deposit; foreign firms may not solicit Turkish residents, and SPK blocks unlicensed sites.",
+   "ruleZh": "杠杆外汇只能在土耳其资本市场委员会（SPK）持牌的公司做。2017 年起散户杠杆上限 10 倍，新开户有较高的最低入金；外国公司不得招揽土耳其居民，SPK 会封锁无牌网站。",
+   "locales": [
+    "tr"
+   ]
+  },
+  {
+   "code": "mn",
+   "slug": "mongolia",
+   "en": "Mongolia",
+   "zh": "蒙古",
+   "regulator": "FRC",
+   "regulatorUrl": "https://www.frc.mn/",
+   "ruleEn": "The Financial Regulatory Commission supervises securities firms and has warned the public about unlicensed online trading platforms. International brokers serve Mongolia from offshore entities, so the protection you get is the offshore regulator’s.",
+   "ruleZh": "蒙古金融监管委员会（FRC）监管证券公司，并多次提醒公众警惕无牌网上交易平台。国际券商都用离岸公司服务蒙古客户，你拿到的保护就是那个离岸监管机构的。",
+   "locales": [
+    "mn"
+   ]
+  },
+  {
+   "code": "br",
+   "slug": "brazil",
+   "en": "Brazil",
+   "zh": "巴西",
+   "regulator": "CVM",
+   "regulatorUrl": "https://www.gov.br/cvm/",
+   "ruleEn": "The CVM does not authorise foreign forex and CFD brokers to solicit Brazilian residents and issues stop orders against those that do. Gold is traded locally on B3.",
+   "ruleZh": "巴西证券委员会没有授权外国外汇和差价合约券商招揽巴西居民，并对违规者发出停止令。本地做黄金在 B3 交易所。",
+   "locales": [
+    "pt-BR"
+   ]
+  }
+ ],
+ "regulators": {
+  "FCA": {
+   "code": "FCA",
+   "name": "Financial Conduct Authority",
+   "country": "United Kingdom",
+   "tier": 1,
+   "nbp": true,
+   "compensation": "FSCS up to £85,000",
+   "register": "https://register.fca.org.uk/"
+  },
+  "ASIC": {
+   "code": "ASIC",
+   "name": "Australian Securities and Investments Commission",
+   "country": "Australia",
+   "tier": 1,
+   "nbp": true,
+   "register": "https://connectonline.asic.gov.au/RegistrySearch/faces/landing/SearchRegisters.jspx"
+  },
+  "CFTC": {
+   "code": "CFTC",
+   "name": "CFTC / NFA",
+   "country": "United States",
+   "tier": 1,
+   "nbp": false,
+   "register": "https://www.nfa.futures.org/BasicNet/"
+  },
+  "MAS": {
+   "code": "MAS",
+   "name": "Monetary Authority of Singapore",
+   "country": "Singapore",
+   "tier": 1,
+   "nbp": false,
+   "register": "https://eservices.mas.gov.sg/fid"
+  },
+  "JFSA": {
+   "code": "JFSA",
+   "name": "Financial Services Agency",
+   "country": "Japan",
+   "tier": 1,
+   "nbp": false,
+   "register": "https://www.fsa.go.jp/en/regulated/licensed/index.html"
+  },
+  "BaFin": {
+   "code": "BaFin",
+   "name": "BaFin",
+   "country": "Germany",
+   "tier": 1,
+   "nbp": true,
+   "compensation": "EdW up to €20,000",
+   "register": "https://portal.mvp.bafin.de/database/InstInfo/"
+  },
+  "CBI": {
+   "code": "CBI",
+   "name": "Central Bank of Ireland",
+   "country": "Ireland",
+   "tier": 1,
+   "nbp": true,
+   "compensation": "ICCL up to €20,000",
+   "register": "https://registers.centralbank.ie/"
+  },
+  "CIRO": {
+   "code": "CIRO",
+   "name": "Canadian Investment Regulatory Organization",
+   "country": "Canada",
+   "tier": 1,
+   "nbp": false,
+   "compensation": "CIPF",
+   "register": "https://www.ciro.ca/investors/check-advisor-or-firm"
+  },
+  "FINMA": {
+   "code": "FINMA",
+   "name": "FINMA",
+   "country": "Switzerland",
+   "tier": 1,
+   "nbp": false,
+   "register": "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/"
+  },
+  "SFC": {
+   "code": "SFC",
+   "name": "Securities and Futures Commission",
+   "country": "Hong Kong",
+   "tier": 1,
+   "nbp": false,
+   "register": "https://apps.sfc.hk/publicregWeb/"
+  },
+  "DFSA_DK": {
+   "code": "Danish FSA",
+   "name": "Finanstilsynet",
+   "country": "Denmark (EU)",
+   "tier": 1,
+   "nbp": true,
+   "compensation": "Investor guarantee up to €20,000",
+   "register": "https://www.finanstilsynet.dk/en/Tal-og-fakta/Virksomheder-under-tilsyn"
+  },
+  "KNF": {
+   "code": "KNF",
+   "name": "Polish Financial Supervision Authority",
+   "country": "Poland (EU)",
+   "tier": 2,
+   "nbp": true,
+   "compensation": "KDPW scheme up to €22,000",
+   "register": "https://www.knf.gov.pl/en/"
+  },
+  "EFSA": {
+   "code": "EFSA",
+   "name": "Estonian Financial Supervision Authority",
+   "country": "Estonia (EU)",
+   "tier": 2,
+   "nbp": true,
+   "compensation": "Investor protection up to €20,000",
+   "register": "https://www.fi.ee/en"
+  },
+  "BAPPEBTI": {
+   "code": "BAPPEBTI",
+   "name": "Commodity Futures Trading Regulatory Agency",
+   "country": "Indonesia",
+   "tier": 2,
+   "nbp": false,
+   "register": "https://bappebti.go.id/pialang_berjangka"
+  },
+  "CySEC": {
+   "code": "CySEC",
+   "name": "Cyprus Securities and Exchange Commission",
+   "country": "Cyprus (EU)",
+   "tier": 2,
+   "nbp": true,
+   "compensation": "ICF up to €20,000",
+   "register": "https://www.cysec.gov.cy/en-GB/entities/investment-firms/"
+  },
+  "DFSA": {
+   "code": "DFSA",
+   "name": "Dubai Financial Services Authority",
+   "country": "UAE (DIFC)",
+   "tier": 2,
+   "nbp": false,
+   "register": "https://www.dfsa.ae/public-register"
+  },
+  "FSRA": {
+   "code": "FSRA",
+   "name": "ADGM Financial Services Regulatory Authority",
+   "country": "UAE (ADGM)",
+   "tier": 2,
+   "nbp": false,
+   "register": "https://www.adgm.com/public-registers/fsra"
+  },
+  "FSCA": {
+   "code": "FSCA",
+   "name": "Financial Sector Conduct Authority",
+   "country": "South Africa",
+   "tier": 2,
+   "nbp": false,
+   "register": "https://www.fsca.co.za/Fais/Search_FSP.htm"
+  },
+  "CMA_KE": {
+   "code": "CMA",
+   "name": "Capital Markets Authority",
+   "country": "Kenya",
+   "tier": 3,
+   "nbp": false,
+   "register": "https://www.cma.or.ke/licensees-market-players/"
+  },
+  "CIMA": {
+   "code": "CIMA",
+   "name": "Cayman Islands Monetary Authority",
+   "country": "Cayman Islands",
+   "tier": 3,
+   "nbp": false,
+   "register": "https://www.cima.ky/search-entities-cima"
+  },
+  "FSC_MU": {
+   "code": "FSC",
+   "name": "Financial Services Commission",
+   "country": "Mauritius",
+   "tier": 3,
+   "nbp": false,
+   "register": "https://www.fscmauritius.org/en/supervision/register-of-licensees"
+  },
+  "LFSA": {
+   "code": "LFSA",
+   "name": "Labuan Financial Services Authority",
+   "country": "Malaysia (Labuan)",
+   "tier": 3,
+   "nbp": false,
+   "register": "https://www.labuanfsa.gov.my/regulated-entities/"
+  },
+  "BMA": {
+   "code": "BMA",
+   "name": "Bermuda Monetary Authority",
+   "country": "Bermuda",
+   "tier": 3,
+   "nbp": false,
+   "register": "https://www.bma.bm/regulated-entities"
+  },
+  "SCB": {
+   "code": "SCB",
+   "name": "Securities Commission of The Bahamas",
+   "country": "Bahamas",
+   "tier": 4,
+   "nbp": false,
+   "register": "https://www.scb.gov.bs/registrants/"
+  },
+  "FSA_SC": {
+   "code": "FSA",
+   "name": "Financial Services Authority",
+   "country": "Seychelles",
+   "tier": 4,
+   "nbp": false,
+   "register": "https://fsaseychelles.sc/regulated-entities"
+  },
+  "FSC_BZ": {
+   "code": "FSC",
+   "name": "Financial Services Commission",
+   "country": "Belize",
+   "tier": 4,
+   "nbp": false,
+   "register": "https://www.fscbelize.bz/"
+  },
+  "FSC_BVI": {
+   "code": "FSC",
+   "name": "Financial Services Commission",
+   "country": "British Virgin Islands",
+   "tier": 4,
+   "nbp": false,
+   "register": "https://www.bvifsc.vg/regulated-entities"
+  },
+  "VFSC": {
+   "code": "VFSC",
+   "name": "Vanuatu Financial Services Commission",
+   "country": "Vanuatu",
+   "tier": 4,
+   "nbp": false,
+   "register": "https://www.vfsc.vu/"
+  },
+  "SVG": {
+   "code": "SVG FSA",
+   "name": "Financial Services Authority (company registry only; does not license forex brokers)",
+   "country": "St Vincent & the Grenadines",
+   "tier": 5,
+   "nbp": false,
+   "register": "https://svgfsa.com/"
+  },
+  "OFA_KM": {
+   "code": "OFA",
+   "name": "Offshore Finance Authority",
+   "country": "Comoros (Mwali)",
+   "tier": 5,
+   "nbp": false,
+   "register": "https://mwaliregistrar.com/"
+  },
+  "CMA_AE": {
+   "code": "CMA (UAE)",
+   "name": "Capital Market Authority",
+   "country": "UAE"
+  },
+  "MISA": {
+   "code": "MISA",
+   "name": "Mwali International Services Authority",
+   "country": "Comoros (Mwali)"
+  }
+ }
+}
